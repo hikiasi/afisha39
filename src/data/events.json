@@ -1,32 +1,10 @@
 {
-  "generatedAt": "2026-11-30T15:55:50.861Z",
+  "generatedAt": "2026-12-01T22:56:36.518Z",
   "generator": "scripts/fetch-events.mjs — краулер реальной афиши klops.ru",
   "source": "https://klops.ru/afisha/",
   "note": "Реальные события Калининграда, собранные автоматическим обходом публичной серверной афиши klops.ru (материалы сайта распространяются по лицензии CC BY-SA 4.0). Даты и площадки — из микроформата schema.org/Event. Цена -1 означает платный вход без публикуемой цены.",
-  "horizonDays": 124,
+  "horizonDays": 123,
   "venues": [
-    {
-      "id": "nдворец-спорта-юность-",
-      "name": "Дворец спорта \"Юность\"",
-      "shortName": "Дворец спорта \"Юность\"",
-      "address": "",
-      "district": "",
-      "description": "",
-      "site": null,
-      "lat": 54.707421,
-      "lng": 20.504046
-    },
-    {
-      "id": "dramteatr",
-      "name": "Калининградский областной драматический театр",
-      "shortName": "Драматический театр",
-      "address": "ул. Луначарского, 53",
-      "district": "Центральный район",
-      "description": "Старейший театр региона, открытый в 1947 году. Репертуар включает классику, современную драматургию и постановки для детей.",
-      "site": null,
-      "lat": 54.719664,
-      "lng": 20.492629
-    },
     {
       "id": "nдворец-спорта-янтарный-amber-arena-",
       "name": "Дворец спорта \"Янтарный\" (Amber Arena)",
@@ -37,17 +15,6 @@
       "site": null,
       "lat": 54.749263,
       "lng": 20.485469
-    },
-    {
-      "id": "yantar-hall",
-      "name": "Янтарь-Холл",
-      "shortName": "Янтарь-Холл",
-      "address": "г. Светлогорск, Калининградская область",
-      "district": "Светлогорский городской округ",
-      "description": "Современный концертно-конгрессный комплекс на побережье Балтийского моря: гастрольные шоу, фестивали и форумы.",
-      "site": null,
-      "lat": 54.945671,
-      "lng": 20.159533
     },
     {
       "id": "philharmonic",
@@ -61,6 +28,17 @@
       "lng": 20.509535
     },
     {
+      "id": "dramteatr",
+      "name": "Калининградский областной драматический театр",
+      "shortName": "Драматический театр",
+      "address": "ул. Луначарского, 53",
+      "district": "Центральный район",
+      "description": "Старейший театр региона, открытый в 1947 году. Репертуар включает классику, современную драматургию и постановки для детей.",
+      "site": null,
+      "lat": 54.719664,
+      "lng": 20.492629
+    },
+    {
       "id": "nкалининградский-театр-эстрады",
       "name": "Калининградский театр эстрады",
       "shortName": "Калининградский театр эстрады",
@@ -70,6 +48,28 @@
       "site": null,
       "lat": 54.696761,
       "lng": 20.502133
+    },
+    {
+      "id": "nдворец-спорта-юность-",
+      "name": "Дворец спорта \"Юность\"",
+      "shortName": "Дворец спорта \"Юность\"",
+      "address": "",
+      "district": "",
+      "description": "",
+      "site": null,
+      "lat": 54.707421,
+      "lng": 20.504046
+    },
+    {
+      "id": "yantar-hall",
+      "name": "Янтарь-Холл",
+      "shortName": "Янтарь-Холл",
+      "address": "г. Светлогорск, Калининградская область",
+      "district": "Светлогорский городской округ",
+      "description": "Современный концертно-конгрессный комплекс на побережье Балтийского моря: гастрольные шоу, фестивали и форумы.",
+      "site": null,
+      "lat": 54.945671,
+      "lng": 20.159533
     },
     {
       "id": "nзамок-нойхаузен",
@@ -328,8 +328,8 @@
   "events": [
     {
       "id": "123056",
-      "startsAt": "2026-11-30T09:00:00",
-      "endsAt": "2026-11-30T09:00:00",
+      "startsAt": "2026-12-01T09:00:00",
+      "endsAt": "2026-12-01T09:00:00",
       "title": "Экспозиция музейно-выставочного комплекса «Янтарный замок»",
       "categoryId": "exhibitions",
       "venueId": "n-янтарный-замок-",
@@ -346,8 +346,8 @@
     },
     {
       "id": "121486",
-      "startsAt": "2026-11-30T14:00:00",
-      "endsAt": "2026-11-30T14:00:00",
+      "startsAt": "2026-12-01T14:00:00",
+      "endsAt": "2026-12-01T14:00:00",
       "title": "Выставка «Потоп»",
       "categoryId": "exhibitions",
       "venueId": "nкультурный-квартал-понарт-",
@@ -364,8 +364,8 @@
     },
     {
       "id": "124628",
-      "startsAt": "2026-11-30T17:00:00",
-      "endsAt": "2026-11-30T17:00:00",
+      "startsAt": "2026-12-01T17:00:00",
+      "endsAt": "2026-12-01T17:00:00",
       "title": "Выставка «Искусство вкуса. Посуда и предметы декора из янтаря»",
       "categoryId": "exhibitions",
       "venueId": "amber-museum",
@@ -379,24 +379,6 @@
       "sourceUrl": "https://klops.ru/afisha/124628-vystavka-iskusstvo-vkusa-posuda-i-predmety-dekora-iz-yantarya",
       "ticketUrl": null,
       "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzEwXC8yNlwvNm9wNndvZXZ2OV9tOWs3dW53eXZrMzR3Z3pzY284czhpZDVidHNzOWhqeC5qcGciXSxbInAiLCJ0aHVtYiIsIjQxNngzMjAjIl0sWyJwIiwiZW5jb2RlIiwianBnIiwiLXF1YWxpdHkgODUgLXN0cmlwIC1pbnRlcmxhY2UgUGxhbmUiXV0=/file.jpg?sha=37e6ae06adba9915"
-    },
-    {
-      "id": "124698",
-      "startsAt": "2026-11-30T19:00:00",
-      "endsAt": "2026-11-30T19:00:00",
-      "title": "«Не в свои сани не садись!»",
-      "categoryId": "theatre",
-      "venueId": "nкалининградский-театр-эстрады",
-      "price": -1,
-      "priceNote": "Точная цена — на странице продавца билетов",
-      "ageLimit": "12+",
-      "description": "Действие пьесы происходит в уездном городе Черемухине. Дочь местного купца влюбляется в заезжего молодца, отставного кавалериста. Он красив собой и красиво говорит. Вот только у офицера свои цели — выгодно жениться, чтобы поправить своё материальное положение. Но отец девушки понимает истинное намерение жениха и устраивает ему проверку…\n\nРежиссёр спектакля Роман Самгин создал для вас спектакль, полный музыки, веселья и танцев. Спектакль, собирающий аншлаги и аплодисменты!\n\nДворянство и купечество, любовь и интриги, мораль и нравы XIX века и извечный вопрос — в чём же истинное счастье. …",
-      "highlights": null,
-      "recurring": null,
-      "source": "Klops.ru — афиша Калининграда",
-      "sourceUrl": "https://klops.ru/afisha/124698-ne-v-svoi-sani-ne-sadis",
-      "ticketUrl": "https://widget.kassir.ru/?type=E&key=ae85de6e-3307-c55d-9e9e-63d6bd140d32&domain=kgd.kassir.ru&id=5489494",
-      "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzExXC8wM1wvMmEzbDBnanpkbF9iN2UxNTViMmY5ZjkyZTI0YTUzNjllMjQzNDI3YWFmOS5qcGciXSxbInAiLCJ0aHVtYiIsIjQxNngzMjAjIl0sWyJwIiwiZW5jb2RlIiwianBnIiwiLXF1YWxpdHkgODUgLXN0cmlwIC1pbnRlcmxhY2UgUGxhbmUiXV0=/file.jpg?sha=6618a37b4ba8ab4a"
     },
     {
       "id": "123362",
@@ -770,7 +752,7 @@
       "ageLimit": "16+",
       "description": "Комедия о неслучайных случайностях «Новогодний роман».\n\nВ новогоднюю ночь случайно встречаются незнакомые мужчина и женщина...\n\nКомедия полна искрометного юмора на фоне популярной музыки, которая создает мягкую атмосферу любви и праздника. Все заканчивается звоном бокалов, боем курантов и появлением деда Мороза!",
       "highlights": null,
-      "recurring": "3 даты",
+      "recurring": "4 даты",
       "source": "Klops.ru — афиша Калининграда",
       "sourceUrl": "https://klops.ru/afisha/124793-novogodniy-roman",
       "ticketUrl": "https://widget.afisha.yandex.ru/w/events/169636?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=22",
@@ -1659,24 +1641,6 @@
       "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzEwXC8wMVwvMTR0bHRyanljdl9sNWZ5ZWQxZGJ4dDNmYXk0MmZlNDM2MzIycXoybDR6aC5qcGciXSxbInAiLCJ0aHVtYiIsIjQxNngzMjAjIl0sWyJwIiwiZW5jb2RlIiwianBnIiwiLXF1YWxpdHkgODUgLXN0cmlwIC1pbnRlcmxhY2UgUGxhbmUiXV0=/file.jpg?sha=fbde6cd91884b1ac"
     },
     {
-      "id": "124942-4",
-      "startsAt": "2026-12-23T11:00:00",
-      "endsAt": "2026-12-23T11:00:00",
-      "title": "Новогодний утренник «Герцогиня, дракон и новогодний переполох»",
-      "categoryId": "kids",
-      "venueId": "nзамок-нойхаузен",
-      "price": -1,
-      "priceNote": "Точная цена — на странице продавца билетов",
-      "ageLimit": "0+",
-      "description": "Впервые! Новогодний утренник в настоящем средневековом замке Нойхаузен\n\nПриглашаем вас на наш первый новогодний утренник «Герцогиня, дракон и новогодний переполох». Мы подготовили для вас настоящее сказочное приключение в духе старой доброй сказки, когда дети вместе с главными героями спасают праздник. Сюжет придется по душе детям от 4 до 10-11 лет.\n\nГерцогиня Восточных ворот в ярости — замок не готов к Новому году, а за Круглой башней к тому же притаился дракон! Она ни за что не откроет ворота для Деда Мороза и Снегурочки, пока не убедится, что замок готов к приёму гостей.\n\nШут Тиль Хохотун и служанка Грета Веселушка в компании с Доблестными Рыцарями, умелыми Стряпухами и Весёлым Гусем, Янтарных Дел Мастерицей, Талантливым Парфюмером и Пушистым Стражем Южного флигеля Альпакой берутся всё исправить. …",
-      "highlights": null,
-      "recurring": "4 даты",
-      "source": "Klops.ru — афиша Калининграда",
-      "sourceUrl": "https://klops.ru/afisha/124942-novogodniy-utrennik-gertsoginya-drakon-i-novogodniy-perepoloh",
-      "ticketUrl": "https://widget.afisha.yandex.ru/w/events/924083?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=20137",
-      "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzExXC8yNFwvNzJ5cmV1aGs3Z18zMTJfMjQwXzFfLmpwZyJdLFsicCIsInRodW1iIiwiMzEzeDI0MCswKzAiXSxbInAiLCJ0aHVtYiIsIjQxNngzMjAjIl0sWyJwIiwiZW5jb2RlIiwianBnIiwiLXF1YWxpdHkgODUgLXN0cmlwIC1pbnRlcmxhY2UgUGxhbmUiXV0=/file.jpg?sha=1e32ca4600b726a9"
-    },
-    {
       "id": "124522-1",
       "startsAt": "2026-12-23T11:00:00",
       "endsAt": "2026-12-23T11:00:00",
@@ -1693,6 +1657,24 @@
       "sourceUrl": "https://klops.ru/afisha/124522-tsarevna-lyagushka",
       "ticketUrl": "https://widget.afisha.yandex.ru/w/events/580493?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=22",
       "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzEwXC8xNFwvbTZtZTZxaHljX19fX19fM18uanBnIl0sWyJwIiwidGh1bWIiLCI0MTZ4MzIwIyJdLFsicCIsImVuY29kZSIsImpwZyIsIi1xdWFsaXR5IDg1IC1zdHJpcCAtaW50ZXJsYWNlIFBsYW5lIl1d/file.jpg?sha=4fa662efa7430a5c"
+    },
+    {
+      "id": "124942-4",
+      "startsAt": "2026-12-23T13:00:00",
+      "endsAt": "2026-12-23T13:00:00",
+      "title": "Новогодний утренник «Герцогиня, дракон и новогодний переполох»",
+      "categoryId": "kids",
+      "venueId": "nзамок-нойхаузен",
+      "price": -1,
+      "priceNote": "Точная цена — на странице продавца билетов",
+      "ageLimit": "0+",
+      "description": "Впервые! Новогодний утренник в настоящем средневековом замке Нойхаузен\n\nПриглашаем вас на наш первый новогодний утренник «Герцогиня, дракон и новогодний переполох». Мы подготовили для вас настоящее сказочное приключение в духе старой доброй сказки, когда дети вместе с главными героями спасают праздник. Сюжет придется по душе детям от 4 до 10-11 лет.\n\nГерцогиня Восточных ворот в ярости — замок не готов к Новому году, а за Круглой башней к тому же притаился дракон! Она ни за что не откроет ворота для Деда Мороза и Снегурочки, пока не убедится, что замок готов к приёму гостей.\n\nШут Тиль Хохотун и служанка Грета Веселушка в компании с Доблестными Рыцарями, умелыми Стряпухами и Весёлым Гусем, Янтарных Дел Мастерицей, Талантливым Парфюмером и Пушистым Стражем Южного флигеля Альпакой берутся всё исправить. …",
+      "highlights": null,
+      "recurring": "4 даты",
+      "source": "Klops.ru — афиша Калининграда",
+      "sourceUrl": "https://klops.ru/afisha/124942-novogodniy-utrennik-gertsoginya-drakon-i-novogodniy-perepoloh",
+      "ticketUrl": "https://widget.afisha.yandex.ru/w/events/924083?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=20137",
+      "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzExXC8yNFwvNzJ5cmV1aGs3Z18zMTJfMjQwXzFfLmpwZyJdLFsicCIsInRodW1iIiwiMzEzeDI0MCswKzAiXSxbInAiLCJ0aHVtYiIsIjQxNngzMjAjIl0sWyJwIiwiZW5jb2RlIiwianBnIiwiLXF1YWxpdHkgODUgLXN0cmlwIC1pbnRlcmxhY2UgUGxhbmUiXV0=/file.jpg?sha=1e32ca4600b726a9"
     },
     {
       "id": "124522-2",
@@ -1958,29 +1940,11 @@
       "ageLimit": "16+",
       "description": "Комедия о неслучайных случайностях «Новогодний роман».\n\nВ новогоднюю ночь случайно встречаются незнакомые мужчина и женщина...\n\nКомедия полна искрометного юмора на фоне популярной музыки, которая создает мягкую атмосферу любви и праздника. Все заканчивается звоном бокалов, боем курантов и появлением деда Мороза!",
       "highlights": null,
-      "recurring": "3 даты",
+      "recurring": "4 даты",
       "source": "Klops.ru — афиша Калининграда",
       "sourceUrl": "https://klops.ru/afisha/124793-novogodniy-roman",
       "ticketUrl": "https://widget.afisha.yandex.ru/w/events/169636?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=22",
       "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzExXC8xM1wvNW9semsza2tpcl82YWQxMDJkZmYzNWNkZTUyODU5YzVlMGRfMV8uanBnIl0sWyJwIiwidGh1bWIiLCI0MTZ4MzIwIyJdLFsicCIsImVuY29kZSIsImpwZyIsIi1xdWFsaXR5IDg1IC1zdHJpcCAtaW50ZXJsYWNlIFBsYW5lIl1d/file.jpg?sha=707350948b313d28"
-    },
-    {
-      "id": "124543-1",
-      "startsAt": "2026-12-27T11:00:00",
-      "endsAt": "2026-12-27T11:00:00",
-      "title": "«Пиф и Лира: Ёлка на воде 2»",
-      "categoryId": "festivals",
-      "venueId": "nдворец-спорта-юность-",
-      "price": -1,
-      "priceNote": "Точная цена — на странице продавца билетов",
-      "ageLimit": "0+",
-      "description": "Новое новогоднее водно-акробатическое шоу для всей семьи. Еще больше артистов, волшебства и зрелищных номеров на воде и в воздухе.\n\nЭтой зимой Пиф и Лира снова приглашают зрителей в сказочный мир, где вода становится сценой, акробаты взлетают над бассейном, а до наступления Нового года остаются считанные минуты.\n\nНа этот раз Морские часы неожиданно останавливаются прямо перед полуночью. Чтобы время снова пошло и Новый год наступил, Пифу и Лире предстоит отправиться в большое путешествие и разгадать 5 секретов времени. Каждое из них станет началом новой истории и откроет героям и зрителям отдельный сказочный мир.\n\nВ шоу примут участие 100 артистов и спортсменов: синхронисты, прыгуны в воду, воздушные гимнасты и акробаты, актеры и танцоры. …",
-      "highlights": null,
-      "recurring": "4 даты",
-      "source": "Klops.ru — афиша Калининграда",
-      "sourceUrl": "https://klops.ru/afisha/124543-pif-i-lira-yolka-na-vode-2",
-      "ticketUrl": "https://widget.afisha.yandex.ru/w/events/903880?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=22",
-      "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzEwXC8xNlwvMnpndmc0cnRpNl8zMTJfMjQwXzFfLnBuZyJdLFsicCIsInRodW1iIiwiMzEyeDI0MCswKzAiXSxbInAiLCJ0aHVtYiIsIjQxNngzMjAjIl0sWyJwIiwiZW5jb2RlIiwianBnIiwiLXF1YWxpdHkgODUgLXN0cmlwIC1pbnRlcmxhY2UgUGxhbmUiXV0=/file.jpg?sha=7378446e7c22abad"
     },
     {
       "id": "124782-3",
@@ -1999,6 +1963,24 @@
       "sourceUrl": "https://klops.ru/afisha/124782-novogodniy-detektiv",
       "ticketUrl": "https://widget.afisha.yandex.ru/w/events/916738?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=22",
       "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzExXC8xMVwvM3FhMTYyMndmOF9hNDEzNjM2OF85NTQzXzQ0ZTJfOWRlZV9kZWMwZGE4ODZlYWYuanBlZyJdLFsicCIsInRodW1iIiwiMTAwMHg1NjgjIl0sWyJwIiwiZW5jb2RlIiwianBnIiwiLXF1YWxpdHkgODUgLXN0cmlwIC1pbnRlcmxhY2UgUGxhbmUiXV0=/file.jpg?sha=297068b274df602f"
+    },
+    {
+      "id": "124543-1",
+      "startsAt": "2026-12-27T11:00:00",
+      "endsAt": "2026-12-27T11:00:00",
+      "title": "«Пиф и Лира: Ёлка на воде 2»",
+      "categoryId": "festivals",
+      "venueId": "nдворец-спорта-юность-",
+      "price": -1,
+      "priceNote": "Точная цена — на странице продавца билетов",
+      "ageLimit": "0+",
+      "description": "Новое новогоднее водно-акробатическое шоу для всей семьи. Еще больше артистов, волшебства и зрелищных номеров на воде и в воздухе.\n\nЭтой зимой Пиф и Лира снова приглашают зрителей в сказочный мир, где вода становится сценой, акробаты взлетают над бассейном, а до наступления Нового года остаются считанные минуты.\n\nНа этот раз Морские часы неожиданно останавливаются прямо перед полуночью. Чтобы время снова пошло и Новый год наступил, Пифу и Лире предстоит отправиться в большое путешествие и разгадать 5 секретов времени. Каждое из них станет началом новой истории и откроет героям и зрителям отдельный сказочный мир.\n\nВ шоу примут участие 100 артистов и спортсменов: синхронисты, прыгуны в воду, воздушные гимнасты и акробаты, актеры и танцоры. …",
+      "highlights": null,
+      "recurring": "4 даты",
+      "source": "Klops.ru — афиша Калининграда",
+      "sourceUrl": "https://klops.ru/afisha/124543-pif-i-lira-yolka-na-vode-2",
+      "ticketUrl": "https://widget.afisha.yandex.ru/w/events/903880?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=22",
+      "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzEwXC8xNlwvMnpndmc0cnRpNl8zMTJfMjQwXzFfLnBuZyJdLFsicCIsInRodW1iIiwiMzEyeDI0MCswKzAiXSxbInAiLCJ0aHVtYiIsIjQxNngzMjAjIl0sWyJwIiwiZW5jb2RlIiwianBnIiwiLXF1YWxpdHkgODUgLXN0cmlwIC1pbnRlcmxhY2UgUGxhbmUiXV0=/file.jpg?sha=7378446e7c22abad"
     },
     {
       "id": "124574-3",
@@ -2264,7 +2246,7 @@
       "ageLimit": "16+",
       "description": "Комедия о неслучайных случайностях «Новогодний роман».\n\nВ новогоднюю ночь случайно встречаются незнакомые мужчина и женщина...\n\nКомедия полна искрометного юмора на фоне популярной музыки, которая создает мягкую атмосферу любви и праздника. Все заканчивается звоном бокалов, боем курантов и появлением деда Мороза!",
       "highlights": null,
-      "recurring": "3 даты",
+      "recurring": "4 даты",
       "source": "Klops.ru — афиша Калининграда",
       "sourceUrl": "https://klops.ru/afisha/124793-novogodniy-roman",
       "ticketUrl": "https://widget.afisha.yandex.ru/w/events/169636?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=22",
@@ -2539,6 +2521,24 @@
       "sourceUrl": "https://klops.ru/afisha/124929-novogodnyaya-ekskursiya-kurortnaya-skazka",
       "ticketUrl": "https://widget.afisha.yandex.ru/w/events/923129?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=20139",
       "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzExXC8yM1wvM213ZWtlZzRtbF9JTUdfMjAyNTEyMzBfMTIyMzU3Xzg5MC5qcGciXSxbInAiLCJ0aHVtYiIsIjQxNngzMjAjIl0sWyJwIiwiZW5jb2RlIiwianBnIiwiLXF1YWxpdHkgODUgLXN0cmlwIC1pbnRlcmxhY2UgUGxhbmUiXV0=/file.jpg?sha=5616b2f93de02162"
+    },
+    {
+      "id": "124793-4",
+      "startsAt": "2027-01-03T18:00:00",
+      "endsAt": "2027-01-03T18:00:00",
+      "title": "«Новогодний роман»",
+      "categoryId": "theatre",
+      "venueId": "nтеатр-николая-захарова",
+      "price": -1,
+      "priceNote": "Точная цена — на странице продавца билетов",
+      "ageLimit": "16+",
+      "description": "Комедия о неслучайных случайностях «Новогодний роман».\n\nВ новогоднюю ночь случайно встречаются незнакомые мужчина и женщина...\n\nКомедия полна искрометного юмора на фоне популярной музыки, которая создает мягкую атмосферу любви и праздника. Все заканчивается звоном бокалов, боем курантов и появлением деда Мороза!",
+      "highlights": null,
+      "recurring": "4 даты",
+      "source": "Klops.ru — афиша Калининграда",
+      "sourceUrl": "https://klops.ru/afisha/124793-novogodniy-roman",
+      "ticketUrl": "https://widget.afisha.yandex.ru/w/events/169636?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=22",
+      "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzExXC8xM1wvNW9semsza2tpcl82YWQxMDJkZmYzNWNkZTUyODU5YzVlMGRfMV8uanBnIl0sWyJwIiwidGh1bWIiLCI0MTZ4MzIwIyJdLFsicCIsImVuY29kZSIsImpwZyIsIi1xdWFsaXR5IDg1IC1zdHJpcCAtaW50ZXJsYWNlIFBsYW5lIl1d/file.jpg?sha=707350948b313d28"
     },
     {
       "id": "124708-2",

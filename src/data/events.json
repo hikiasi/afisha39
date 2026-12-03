@@ -1,21 +1,10 @@
 {
-  "generatedAt": "2026-12-01T22:56:36.518Z",
+  "generatedAt": "2026-12-03T04:05:27.988Z",
   "generator": "scripts/fetch-events.mjs — краулер реальной афиши klops.ru",
   "source": "https://klops.ru/afisha/",
   "note": "Реальные события Калининграда, собранные автоматическим обходом публичной серверной афиши klops.ru (материалы сайта распространяются по лицензии CC BY-SA 4.0). Даты и площадки — из микроформата schema.org/Event. Цена -1 означает платный вход без публикуемой цены.",
-  "horizonDays": 123,
+  "horizonDays": 121,
   "venues": [
-    {
-      "id": "nдворец-спорта-янтарный-amber-arena-",
-      "name": "Дворец спорта \"Янтарный\" (Amber Arena)",
-      "shortName": "ДС «Янтарный»",
-      "address": "",
-      "district": "",
-      "description": "",
-      "site": null,
-      "lat": 54.749263,
-      "lng": 20.485469
-    },
     {
       "id": "philharmonic",
       "name": "Калининградская областная филармония им. Е. Ф. Светланова",
@@ -26,6 +15,28 @@
       "site": "https://kldphil.ru",
       "lat": 54.697547,
       "lng": 20.509535
+    },
+    {
+      "id": "yantar-hall",
+      "name": "Янтарь-Холл",
+      "shortName": "Янтарь-Холл",
+      "address": "г. Светлогорск, Калининградская область",
+      "district": "Светлогорский городской округ",
+      "description": "Современный концертно-конгрессный комплекс на побережье Балтийского моря: гастрольные шоу, фестивали и форумы.",
+      "site": null,
+      "lat": 54.945671,
+      "lng": 20.159533
+    },
+    {
+      "id": "nдворец-спорта-янтарный-amber-arena-",
+      "name": "Дворец спорта \"Янтарный\" (Amber Arena)",
+      "shortName": "ДС «Янтарный»",
+      "address": "",
+      "district": "",
+      "description": "",
+      "site": null,
+      "lat": 54.749263,
+      "lng": 20.485469
     },
     {
       "id": "dramteatr",
@@ -59,17 +70,6 @@
       "site": null,
       "lat": 54.707421,
       "lng": 20.504046
-    },
-    {
-      "id": "yantar-hall",
-      "name": "Янтарь-Холл",
-      "shortName": "Янтарь-Холл",
-      "address": "г. Светлогорск, Калининградская область",
-      "district": "Светлогорский городской округ",
-      "description": "Современный концертно-конгрессный комплекс на побережье Балтийского моря: гастрольные шоу, фестивали и форумы.",
-      "site": null,
-      "lat": 54.945671,
-      "lng": 20.159533
     },
     {
       "id": "nзамок-нойхаузен",
@@ -259,6 +259,17 @@
       "lng": 19.939518
     },
     {
+      "id": "nфилиал-цмш-аии-балтийский-",
+      "name": "Филиал ЦМШ — АИИ «Балтийский»",
+      "shortName": "Филиал ЦМШ — АИИ «Балтийский»",
+      "address": "",
+      "district": "",
+      "description": "",
+      "site": null,
+      "lat": 54.696454,
+      "lng": 20.542368
+    },
+    {
       "id": "nул-ялтинская-20",
       "name": "ул. Ялтинская 20",
       "shortName": "ул. Ялтинская 20",
@@ -314,6 +325,17 @@
       "lng": 20.503669
     },
     {
+      "id": "nистория-в-тарелке",
+      "name": "История в тарелке",
+      "shortName": "История в тарелке",
+      "address": "",
+      "district": "",
+      "description": "",
+      "site": null,
+      "lat": 54.716227,
+      "lng": 20.535209
+    },
+    {
       "id": "nмузей-курортной-моды",
       "name": "Музей курортной моды",
       "shortName": "Музей курортной моды",
@@ -328,8 +350,8 @@
   "events": [
     {
       "id": "123056",
-      "startsAt": "2026-12-01T09:00:00",
-      "endsAt": "2026-12-01T09:00:00",
+      "startsAt": "2026-12-03T09:00:00",
+      "endsAt": "2026-12-03T09:00:00",
       "title": "Экспозиция музейно-выставочного комплекса «Янтарный замок»",
       "categoryId": "exhibitions",
       "venueId": "n-янтарный-замок-",
@@ -346,8 +368,8 @@
     },
     {
       "id": "121486",
-      "startsAt": "2026-12-01T14:00:00",
-      "endsAt": "2026-12-01T14:00:00",
+      "startsAt": "2026-12-03T14:00:00",
+      "endsAt": "2026-12-03T14:00:00",
       "title": "Выставка «Потоп»",
       "categoryId": "exhibitions",
       "venueId": "nкультурный-квартал-понарт-",
@@ -364,8 +386,8 @@
     },
     {
       "id": "124628",
-      "startsAt": "2026-12-01T17:00:00",
-      "endsAt": "2026-12-01T17:00:00",
+      "startsAt": "2026-12-03T17:00:00",
+      "endsAt": "2026-12-03T17:00:00",
       "title": "Выставка «Искусство вкуса. Посуда и предметы декора из янтаря»",
       "categoryId": "exhibitions",
       "venueId": "amber-museum",
@@ -379,24 +401,6 @@
       "sourceUrl": "https://klops.ru/afisha/124628-vystavka-iskusstvo-vkusa-posuda-i-predmety-dekora-iz-yantarya",
       "ticketUrl": null,
       "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzEwXC8yNlwvNm9wNndvZXZ2OV9tOWs3dW53eXZrMzR3Z3pzY284czhpZDVidHNzOWhqeC5qcGciXSxbInAiLCJ0aHVtYiIsIjQxNngzMjAjIl0sWyJwIiwiZW5jb2RlIiwianBnIiwiLXF1YWxpdHkgODUgLXN0cmlwIC1pbnRlcmxhY2UgUGxhbmUiXV0=/file.jpg?sha=37e6ae06adba9915"
-    },
-    {
-      "id": "123362",
-      "startsAt": "2026-12-02T20:00:00",
-      "endsAt": "2026-12-02T20:00:00",
-      "title": "Леонид Агутин",
-      "categoryId": "concerts",
-      "venueId": "nдворец-спорта-янтарный-amber-arena-",
-      "price": -1,
-      "priceNote": "Точная цена — на странице продавца билетов",
-      "ageLimit": "6+",
-      "description": "Леонид Агутин — поэт, композитор, певец и одна из ярчайших фигур российского шоу‑бизнеса — приезжает в Калининград с большим сольным концертом.\n\nЗа более чем 30 лет на сцене он выпустил 16 альбомов, многие из которых возглавляли хит‑парады, а его песни звучат на радиостанциях с 1994 года.\n\nЛеонид Агутин — лучшая сторона современной российской музыки. Он не умещается в какие-либо сценические клише, именно поэтому так выделяется и стоит особняком среди самых известных российских музыкантов. Он многократный лауреат «Песни года», «Золотого граммофона» (10 раз), «Виктории» и других премий, автор саундтреков к фильмам, победитель телешоу «Две звезды» и наставник проектов «Голос» и «Голос. Дети». Работает в жанре поп-музыки, но при этом его творчество — это и фанк, и поп-рок, и кантри, и более сложные развернутые вещи, а его альбом La Vida Cosmopolita даже попал в лонг‑лист премии «Грэмми». …",
-      "highlights": null,
-      "recurring": null,
-      "source": "Klops.ru — афиша Калининграда",
-      "sourceUrl": "https://klops.ru/afisha/123362-leonid-agutin",
-      "ticketUrl": "https://widget.afisha.yandex.ru/w/sessions/ticketsteam-571@62871135?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=22",
-      "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzA1XC8yOVwvMng4enpvN3UydF9fMzEyXzI0MC5qcGciXSxbInAiLCJ0aHVtYiIsIjMxMngyNDArMCswIl0sWyJwIiwidGh1bWIiLCI0MTZ4MzIwIyJdLFsicCIsImVuY29kZSIsImpwZyIsIi1xdWFsaXR5IDg1IC1zdHJpcCAtaW50ZXJsYWNlIFBsYW5lIl1d/file.jpg?sha=3b6d6b3545f547d2"
     },
     {
       "id": "124913",
@@ -469,6 +473,24 @@
       "sourceUrl": "https://klops.ru/afisha/123653-komediynoe-shou-slovo-patsanam",
       "ticketUrl": "https://widget.afisha.yandex.ru/w/events/766450?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=22",
       "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzEwXC8wNlwvenc2emNjZWRfXzEwODBfMTA4MC5wbmciXSxbInAiLCJ0aHVtYiIsIjQxNngzMjAjIl0sWyJwIiwiZW5jb2RlIiwianBnIiwiLXF1YWxpdHkgODUgLXN0cmlwIC1pbnRlcmxhY2UgUGxhbmUiXV0=/file.jpg?sha=d56356dade5c68a6"
+    },
+    {
+      "id": "124993",
+      "startsAt": "2026-12-04T13:00:00",
+      "endsAt": "2026-12-04T13:00:00",
+      "title": "Вкусы Калининградской области: экскурсия-погружение и гастрономический театр «История в тарелке»",
+      "categoryId": "education",
+      "venueId": "nистория-в-тарелке",
+      "price": -1,
+      "priceNote": "Точная цена — на странице продавца билетов",
+      "ageLimit": "18+",
+      "description": "«История в тарелке» — гастрономическое культурное пространство в историческом здании музея гастрономии «Блокгауз» в центре Калининграда. Здесь история региона раскрывается через современную авторскую кухню, атмосферу XIX века и гастрономические впечатления. Проект объединяет ресторан, музейное пространство и гастрономический театр, где каждое блюдо становится частью культурного рассказа о Калининградской области.Гастрономическая экскурсия «История в тарелке» — это путешествие сквозь эпохи региона. В зависимости от погоды программа начинается с прогулки-экскурсии от Королевских ворот до ресторана либо с экскурсии в музее «Блокгауз».После экскурсии гостей ждёт авторский гастрономический сет в сопровождении ведущего историка, сомелье и шеф-повара. Каждая подача сопровождается рассказом об истории региона, гастрономических традициях и локальных продуктах.",
+      "highlights": null,
+      "recurring": null,
+      "source": "Klops.ru — афиша Калининграда",
+      "sourceUrl": "https://klops.ru/afisha/124993-vkusy-kaliningradskoy-oblasti-ekskursiya-pogruzhenie-i-gastronomicheskiy-teatr-istoriya-v-tarelke",
+      "ticketUrl": "https://widget.afisha.yandex.ru/w/events/839809?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=22",
+      "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzEyXC8wMlwvNTJjMDRlZHk1MV82YTE0NDNiOTBiZGY5Y2YxYWNmMDZhMTgucG5nIl0sWyJwIiwidGh1bWIiLCI0MTZ4MzIwIyJdLFsicCIsImVuY29kZSIsImpwZyIsIi1xdWFsaXR5IDg1IC1zdHJpcCAtaW50ZXJsYWNlIFBsYW5lIl1d/file.jpg?sha=2e5414beee631fca"
     },
     {
       "id": "124914",
@@ -631,6 +653,24 @@
       "sourceUrl": "https://klops.ru/afisha/124181-balet-belosnezhka-i-sem-gnomov",
       "ticketUrl": "https://widget.afisha.yandex.ru/w/sessions/ticketsteam-571@63356894?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=22",
       "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzA5XC8wN1wvNzc3MjUxNmI2eV9fMTAyNF83NTBfY29weS5qcGciXSxbInAiLCJ0aHVtYiIsIjk3NXg3NTArMjQrMCJdLFsicCIsInRodW1iIiwiNDE2eDMyMCMiXSxbInAiLCJlbmNvZGUiLCJqcGciLCItcXVhbGl0eSA4NSAtc3RyaXAgLWludGVybGFjZSBQbGFuZSJdXQ==/file.jpg?sha=fa25265fa93a68bd"
+    },
+    {
+      "id": "124995",
+      "startsAt": "2026-12-05T16:00:00",
+      "endsAt": "2026-12-05T16:00:00",
+      "title": "«Гармония звуков: встреча с оркестром»",
+      "categoryId": "concerts",
+      "venueId": "nфилиал-цмш-аии-балтийский-",
+      "price": -1,
+      "priceNote": "Точная цена — на странице продавца билетов",
+      "ageLimit": "6+",
+      "description": "Учащиеся Филиала ЦМШ-АИИ «Балтийский» выступят в сопровождении Калининградского симфонического оркестра под управлением Михаила Кирхгоффа (художественный руководитель — заслуженный деятель искусств России А. А. Фельдман).\n\nПарад инструментов: фортепиано, скрипка, виолончель, ксилофон, флейта, гобой, кларнет, фагот, валторна и тромбон. В программе — К. Райнеке, Ф. Гидаша, В. А. Моцарта, И. Гуммеля, Ф. Мендельсона, К. Сен-Санса, Т. Маюдзуми, Р. Глиэра, Н. Римского-Корсакова, А. Глазунова, Э. Лало и С. Рахманинова.\n\nДвенадцать солистов, два отделения и почти сто минут музыки. …",
+      "highlights": null,
+      "recurring": null,
+      "source": "Klops.ru — афиша Калининграда",
+      "sourceUrl": "https://klops.ru/afisha/124995-garmoniya-zvukov-vstrecha-s-orkestrom",
+      "ticketUrl": "https://forms.yandex.ru/u/6aedb71649af475769f0cf13/",
+      "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzEyXC8wMlwvOGdkaTJqMW0wcl8yMDI2XzEyXzAyXzE3LjEwLjM3LmpwZyJdLFsicCIsInRodW1iIiwiNDE2eDMyMCMiXSxbInAiLCJlbmNvZGUiLCJqcGciLCItcXVhbGl0eSA4NSAtc3RyaXAgLWludGVybGFjZSBQbGFuZSJdXQ==/file.jpg?sha=5423cac2e3f706c9"
     },
     {
       "id": "124371",
@@ -865,6 +905,24 @@
       "sourceUrl": "https://klops.ru/afisha/124526-novye-priklyucheniya-buratino",
       "ticketUrl": "https://widget.afisha.yandex.ru/w/sessions/ticketsteam-571@64753073?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=22",
       "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzEwXC8xNFwvOGJ2amhybXA3al9CdXJhdGlub18xXy5qcGciXSxbInAiLCJ0aHVtYiIsIjQxNngzMjAjIl0sWyJwIiwiZW5jb2RlIiwianBnIiwiLXF1YWxpdHkgODUgLXN0cmlwIC1pbnRlcmxhY2UgUGxhbmUiXV0=/file.jpg?sha=d892edf548caff8a"
+    },
+    {
+      "id": "124992",
+      "startsAt": "2026-12-06T11:00:00",
+      "endsAt": "2026-12-06T11:00:00",
+      "title": "Благотворительный предновогодний забег",
+      "categoryId": "education",
+      "venueId": "cathedral",
+      "price": 0,
+      "priceNote": null,
+      "ageLimit": "0+",
+      "description": "Деды Морозы, на старт! В Калининграде пройдёт благотворительный предновогодний забег\n\n6 декабря на острове Канта состоится праздничный «Забег Дедов Морозов». Деды Морозы, Снегурочки, снеговики и другие зимние персонажи выйдут на дистанцию 1,3 км, чтобы вместе открыть сезон новогодних гуляний и помочь детям, подопечным Благотворительного центра «Верю в чудо».\n\nВ преддверии Нового года Благотворительный центр «Верю в чудо» приглашает калининградцев на самый добрый забег наступающей зимы. 6 декабря площадь у Кафедрального собора на острове Канта превратится в место встречи новогодних героев и всех, кто хочет провести этот зимний день весело и с пользой.\n\nГлавное правило забега — праздничный образ! Организаторы приглашают участников достать из шкафов костюмы Дедов Морозов, Снегурочек и других любимых зимних персонажей. …",
+      "highlights": null,
+      "recurring": null,
+      "source": "Klops.ru — афиша Калининграда",
+      "sourceUrl": "https://klops.ru/afisha/124992-blagotvoritelnyy-prednovogodniy-zabeg",
+      "ticketUrl": null,
+      "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzEyXC8wMlwvOXB0Z243bW9vbF9IUTNOVV9CZ3A5NnpjajNtdXhGZnVWVjl0aVFyWGNfS0E4QWVnak4wYjBDXzF0ZFpMMVNlYnpJZHByd3lieTYuanBnIl0sWyJwIiwidGh1bWIiLCI0MTZ4MzIwIyJdLFsicCIsImVuY29kZSIsImpwZyIsIi1xdWFsaXR5IDg1IC1zdHJpcCAtaW50ZXJsYWNlIFBsYW5lIl1d/file.jpg?sha=b02ab2077afca35f"
     },
     {
       "id": "124864",
@@ -2773,6 +2831,24 @@
       "sourceUrl": "https://klops.ru/afisha/124929-novogodnyaya-ekskursiya-kurortnaya-skazka",
       "ticketUrl": "https://widget.afisha.yandex.ru/w/events/923129?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=20139",
       "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzExXC8yM1wvM213ZWtlZzRtbF9JTUdfMjAyNTEyMzBfMTIyMzU3Xzg5MC5qcGciXSxbInAiLCJ0aHVtYiIsIjQxNngzMjAjIl0sWyJwIiwiZW5jb2RlIiwianBnIiwiLXF1YWxpdHkgODUgLXN0cmlwIC1pbnRlcmxhY2UgUGxhbmUiXV0=/file.jpg?sha=5616b2f93de02162"
+    },
+    {
+      "id": "124928",
+      "startsAt": "2027-01-08T19:00:00",
+      "endsAt": "2027-01-08T19:00:00",
+      "title": "Эдит Пиаф. На Балу удачи",
+      "categoryId": "theatre",
+      "venueId": "yantar-hall",
+      "price": -1,
+      "priceNote": "Точная цена — на странице продавца билетов",
+      "ageLimit": "12+",
+      "description": "Спектакль о необыкновенной жизни, любви и песнях великой певицы, наполненный живой музыкой, пронзительным вокалом и пластикой, в ярком исполнении актёров, певцов и музыкантов. Режиссёр Николай Захаров вдумчиво и деликатно подошёл к созданию образа Эдит Пиаф, рассказывая о её судьбе и творчестве, таланте, о друзьях и любимых мужчинах.\n\nРежиссёр берет тему удивительной раздвоенности личности героини: ощущавшая себя «маленьким воробышком» Пиаф в моменты робости и страха умела, преодолев себя, петь уверенно и мощно. И не случайно образ французской певицы на сцене создаётся двумя исполнительницами: драматической актрисой и вокалисткой, сплетающими этот сложный и противоречивый образ силой своих дарований.\n\nТема войны — особая в жизни Пиаф.\n\nВ концлагере с французскими военно-пленными она выступала не раз, делая в конце общее фото на память. …",
+      "highlights": null,
+      "recurring": null,
+      "source": "Klops.ru — афиша Калининграда",
+      "sourceUrl": "https://klops.ru/afisha/124928-edit-piaf-na-balu-udachi",
+      "ticketUrl": "https://widget.afisha.yandex.ru/w/sessions/ticketsteam-571@66536874?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=10859",
+      "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzExXC8yMFwvMmNwZHVqajI2Zl9ZQUtIXzE4MDB4OTAwX0FmaXNoYV9zb2J5dGl5YS5qcGciXSxbInAiLCJ0aHVtYiIsIjQxNngzMjAjIl0sWyJwIiwiZW5jb2RlIiwianBnIiwiLXF1YWxpdHkgODUgLXN0cmlwIC1pbnRlcmxhY2UgUGxhbmUiXV0=/file.jpg?sha=fc077a1422178f44"
     },
     {
       "id": "124058-2",

@@ -1,20 +1,20 @@
 {
-  "generatedAt": "2026-12-16T00:36:42.236Z",
+  "generatedAt": "2026-12-16T15:32:36.224Z",
   "generator": "scripts/fetch-events.mjs — краулер реальной афиши klops.ru",
   "source": "https://klops.ru/afisha/",
   "note": "Реальные события Калининграда, собранные автоматическим обходом публичной серверной афиши klops.ru (материалы сайта распространяются по лицензии CC BY-SA 4.0). Даты и площадки — из микроформата schema.org/Event. Цена -1 означает платный вход без публикуемой цены.",
   "horizonDays": 217,
   "venues": [
     {
-      "id": "philharmonic",
-      "name": "Калининградская областная филармония им. Е. Ф. Светланова",
-      "shortName": "Областная филармония",
-      "address": "пр-т Мира, 279 (кирха памяти королевы Луизы) и новый зал на Московском проспекте",
-      "district": "Центральный район",
-      "description": "Главная концертная организация региона: камерный зал в восстановленной кирхе королевы Луизы 1899 года и новый Большой концертный зал с органом.",
-      "site": "https://kldphil.ru",
-      "lat": 54.697547,
-      "lng": 20.509535
+      "id": "nдворец-спорта-юность-",
+      "name": "Дворец спорта \"Юность\"",
+      "shortName": "Дворец спорта \"Юность\"",
+      "address": "",
+      "district": "",
+      "description": "",
+      "site": null,
+      "lat": 54.707421,
+      "lng": 20.504046
     },
     {
       "id": "yantar-hall",
@@ -28,15 +28,26 @@
       "lng": 20.159533
     },
     {
-      "id": "dramteatr",
-      "name": "Калининградский областной драматический театр",
-      "shortName": "Драматический театр",
-      "address": "ул. Луначарского, 53",
-      "district": "Центральный район",
-      "description": "Старейший театр региона, открытый в 1947 году. Репертуар включает классику, современную драматургию и постановки для детей.",
+      "id": "nзамок-тапиау",
+      "name": "Замок Тапиау",
+      "shortName": "Замок Тапиау",
+      "address": "",
+      "district": "",
+      "description": "",
       "site": null,
-      "lat": 54.719664,
-      "lng": 20.492629
+      "lat": 54.644994,
+      "lng": 21.075267
+    },
+    {
+      "id": "philharmonic",
+      "name": "Калининградская областная филармония им. Е. Ф. Светланова",
+      "shortName": "Областная филармония",
+      "address": "пр-т Мира, 279 (кирха памяти королевы Луизы) и новый зал на Московском проспекте",
+      "district": "Центральный район",
+      "description": "Главная концертная организация региона: камерный зал в восстановленной кирхе королевы Луизы 1899 года и новый Большой концертный зал с органом.",
+      "site": "https://kldphil.ru",
+      "lat": 54.697547,
+      "lng": 20.509535
     },
     {
       "id": "nдворец-спорта-янтарный-amber-arena-",
@@ -50,26 +61,26 @@
       "lng": 20.485469
     },
     {
-      "id": "nзамок-тапиау",
-      "name": "Замок Тапиау",
-      "shortName": "Замок Тапиау",
+      "id": "nтрц-европа-фуд-холл-лес-",
+      "name": "ТРЦ «Европа». Фуд-холл «ЛЕС»",
+      "shortName": "ТРЦ «Европа». Фуд-холл «ЛЕС»",
       "address": "",
       "district": "",
       "description": "",
       "site": null,
-      "lat": 54.644994,
-      "lng": 21.075267
+      "lat": 54.718057,
+      "lng": 20.500103
     },
     {
-      "id": "nдворец-спорта-юность-",
-      "name": "Дворец спорта \"Юность\"",
-      "shortName": "Дворец спорта \"Юность\"",
-      "address": "",
-      "district": "",
-      "description": "",
+      "id": "dramteatr",
+      "name": "Калининградский областной драматический театр",
+      "shortName": "Драматический театр",
+      "address": "ул. Луначарского, 53",
+      "district": "Центральный район",
+      "description": "Старейший театр региона, открытый в 1947 году. Репертуар включает классику, современную драматургию и постановки для детей.",
       "site": null,
-      "lat": 54.707421,
-      "lng": 20.504046
+      "lat": 54.719664,
+      "lng": 20.492629
     },
     {
       "id": "nзамок-нойхаузен",
@@ -103,17 +114,6 @@
       "site": null,
       "lat": 54.7206,
       "lng": 20.482981
-    },
-    {
-      "id": "nтеатр-николая-захарова",
-      "name": "Театр Николая Захарова",
-      "shortName": "Театр Николая Захарова",
-      "address": "",
-      "district": "",
-      "description": "",
-      "site": null,
-      "lat": null,
-      "lng": null
     },
     {
       "id": "cathedral",
@@ -180,6 +180,17 @@
       "site": null,
       "lat": 54.721614,
       "lng": 20.465554
+    },
+    {
+      "id": "nтеатр-николая-захарова",
+      "name": "Театр Николая Захарова",
+      "shortName": "Театр Николая Захарова",
+      "address": "",
+      "district": "",
+      "description": "",
+      "site": null,
+      "lat": null,
+      "lng": null
     },
     {
       "id": "nрезиденция-королей-напротив-королевского",
@@ -497,6 +508,24 @@
       "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzExXC8yN1wvM2piZ2RzOXB6OF9fMTUwMF85MDAucG5nIl0sWyJwIiwidGh1bWIiLCIxMTcweDg5OSsxNjUrMCJdLFsicCIsInRodW1iIiwiNDE2eDMyMCMiXSxbInAiLCJlbmNvZGUiLCJqcGciLCItcXVhbGl0eSA4NSAtc3RyaXAgLWludGVybGFjZSBQbGFuZSJdXQ==/file.jpg?sha=9cfde48e47bd4a17"
     },
     {
+      "id": "125154",
+      "startsAt": "2026-12-17T11:00:00",
+      "endsAt": "2026-12-17T11:00:00",
+      "title": "Фуд-холл «ЛЕС» приглашает на джаз, вечеринку и семейные квесты",
+      "categoryId": "festivals",
+      "venueId": "nтрц-европа-фуд-холл-лес-",
+      "price": 0,
+      "priceNote": null,
+      "ageLimit": "16+",
+      "description": "С 17 по 20 декабря на фуд-холле «ЛЕС»: вечер знакомств, джаз, зимние хиты и семейные квесты\n\nНа фуд-холле «ЛЕС» на третьем этаже ТРЦ «Европа» с 17 по 20 декабря пройдут вечер знакомств, концерт живого джаза, вечеринка зимних хитов и семейная программа с играми и квестами.\n\nВ четверг, 17 декабря, с 18:00 до 22:00 гостей ждут интерактивы, знакомства и призы. Вечер будет интересен тем, кто находится в поиске второй половинки.\n\nВ пятницу, 18 декабря, с 19:00 до 01:00 в «ЛЕСу» прозвучит живой джаз. В программе — романтические мелодии и новогодние мотивы в оригинальных аранжировках.\n\nВ субботу, 19 декабря, с 19:00 до 01:00 пройдёт вечеринка зимних хитов. Гостей ждут живой звук, музыкальные сюрпризы, танцы и интерактивы.\n\nВ воскресенье, 20 декабря, с 14:00 до 16:00 «ЛЕС» приглашает семьи с детьми на новогоднюю программу. …",
+      "highlights": null,
+      "recurring": null,
+      "source": "Klops.ru — афиша Калининграда",
+      "sourceUrl": "https://klops.ru/afisha/125154-fud-holl-les-priglashaet-na-dzhaz-vecherinku-i-semeynye-kvesty",
+      "ticketUrl": null,
+      "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzEyXC8xNlwvMTRkMmlzYWE5cV8zMTJ4MjQwLmpwZyJdLFsicCIsInRodW1iIiwiNjI0eDQ4MCswKzAiXSxbInAiLCJ0aHVtYiIsIjQxNngzMjAjIl0sWyJwIiwiZW5jb2RlIiwianBnIiwiLXF1YWxpdHkgODUgLXN0cmlwIC1pbnRlcmxhY2UgUGxhbmUiXV0=/file.jpg?sha=c5ed82cd06cb5311"
+    },
+    {
       "id": "125125",
       "startsAt": "2026-12-17T12:00:00",
       "endsAt": "2026-12-17T12:00:00",
@@ -675,6 +704,24 @@
       "sourceUrl": "https://klops.ru/afisha/125115-novogodnee-bezumie-s-doktorom-ku-ku-interaktivnye-opyty-bumazhnoe-shou-priklyuchenie-dlya-detey-v-panteone",
       "ticketUrl": "https://widget.kassir.ru/?type=A&key=ae85de6e-3307-c55d-9e9e-63d6bd140d32&domain=kgd.kassir.ru&id=310659",
       "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzEyXC8xMVwvMnhtZWsyOXN3Ml9kY2M2NTYxMzYyM2ZiMDc1MGI5YzUwMDM1MTdjMTQ5OC53ZWJwIl0sWyJwIiwidGh1bWIiLCI0MTZ4MzIwIyJdLFsicCIsImVuY29kZSIsImpwZyIsIi1xdWFsaXR5IDg1IC1zdHJpcCAtaW50ZXJsYWNlIFBsYW5lIl1d/file.jpg?sha=a13a2afcb7e7da80"
+    },
+    {
+      "id": "125116",
+      "startsAt": "2026-12-18T14:00:00",
+      "endsAt": "2026-12-18T14:00:00",
+      "title": "Мамин день в арт‑пространстве Пантеон: время поддержки для мам по четвергам",
+      "categoryId": "education",
+      "venueId": "nарт-пространство-пантеон-",
+      "price": -1,
+      "priceNote": "Точная цена — на странице продавца билетов",
+      "ageLimit": "0+",
+      "description": "Каждый четверг с 16:00 до 20:30 в «Пантеоне» открывается особое время для мам, которым нужно просто выдохнуть, почувствовать поддержку и на два часа побыть не только мамой, а ещё и женщиной, личностью, человеком, которому тоже нужна забота.\n\nВ программе вечера:\n\nСвоп детской одежды. Принесите вещи для детей и заберите то, что подойдёт вашему ребёнку. Всё, что не разберут, можно оставить на доброе дело или забрать обратно.\n\nЗнакомство и обмен опытом. Мамы могут рассказать о своем ремесле, поделиться советом и поддержать дург друга.\n\nСекретный гость для мам. Каждую неделю — новый специалист (психолог, визажист, таролог, нумеролог, арт‑терапевт, йога‑тренер, нутрициолог и др.). Мини‑встреча на 30 минут: что‑то полезное и лёгкое, без давления, с возможностью задать вопрос.\n\nДетская зона: творчество и спокойные игры. …",
+      "highlights": null,
+      "recurring": null,
+      "source": "Klops.ru — афиша Калининграда",
+      "sourceUrl": "https://klops.ru/afisha/125116-mamin-den-v-art-prostranstve-panteon-vremya-podderzhki-dlya-mam-po-chetvergam",
+      "ticketUrl": "https://widget.kassir.ru/?type=A&key=ae85de6e-3307-c55d-9e9e-63d6bd140d32&domain=kgd.kassir.ru&id=310653",
+      "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzEyXC8xMVwvNHN4MTBoZ3p6OV9jYTdjOTQxMTc2MTE4MjExYzBlMzVmZTY4YTVmMGVlYS53ZWJwIl0sWyJwIiwidGh1bWIiLCI0MTZ4MzIwIyJdLFsicCIsImVuY29kZSIsImpwZyIsIi1xdWFsaXR5IDg1IC1zdHJpcCAtaW50ZXJsYWNlIFBsYW5lIl1d/file.jpg?sha=bf3fa9a00e0a1d6c"
     },
     {
       "id": "124246-1",
@@ -1001,7 +1048,7 @@
       "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzExXC8xM1wvNXk0YmluMmd6XzZhYTAwYjc4MDRmYjMwMTEwOWMzYTY5Y18yXy5wbmciXSxbInAiLCJ0aHVtYiIsIjQxNngzMjAjIl0sWyJwIiwiZW5jb2RlIiwianBnIiwiLXF1YWxpdHkgODUgLXN0cmlwIC1pbnRlcmxhY2UgUGxhbmUiXV0=/file.jpg?sha=cd07d26557931867"
     },
     {
-      "id": "124611",
+      "id": "124611-1",
       "startsAt": "2026-12-19T18:45:00",
       "endsAt": "2026-12-19T18:45:00",
       "title": "Гастрономический арт-вечер «Код единорога»",
@@ -1012,7 +1059,7 @@
       "ageLimit": "18+",
       "description": "Представьте: высокие своды тронного зала, дрожащий свет сотен свечей и шесть шпалер «Дама с единорогом», которые смотрят на вас сквозь века.\n\nВас ждет погружение в историю через средневековое искусство и еду вместе с Ольгой Тесленко. Мы будем «читать» гобелены через шифр пяти чувств, превращая мильфлёр в осязаемую реальность.\n\nКак пройдет вечер:\n\n18:45 Встреча у ворот. Вас окутает пряный аромат приветственного напитка.\n\n19:00 Вы в тронном зале. На столах накрыты холодные закуски. Начало погружения в историю.\n\n19:05 Арт-лекция от Ольги Тесленко о мистике, символизме и истории шпалер «Дама с единорогом».\n\n19:20 Подача горячего под аккомпанемент живой лютни.\n\n19:40 Интерактив «Эхо замка: правда или миф?».\n\n20:20 Подача десерта — идеальный момент, чтобы загадать желание.\n\n20:40 Фотосессия и время для самых искренних бесед.\n\n21:00 Окончание вечера.\n\n21:15 Отправление трансфера. …",
       "highlights": null,
-      "recurring": null,
+      "recurring": "4 даты",
       "source": "Klops.ru — афиша Калининграда",
       "sourceUrl": "https://klops.ru/afisha/124611-gastronomicheskiy-art-vecher-kod-edinoroga",
       "ticketUrl": "https://widget.afisha.yandex.ru/w/events/907579?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=20136",
@@ -1757,24 +1804,6 @@
       "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzEyXC8wOVwvcXFpcWY1dm9jXzZiMTI5YjcwYmI2ZGEyNGM5NTQ5NDNmMC5wbmciXSxbInAiLCJ0aHVtYiIsIjQxNngzMjAjIl0sWyJwIiwiZW5jb2RlIiwianBnIiwiLXF1YWxpdHkgODUgLXN0cmlwIC1pbnRlcmxhY2UgUGxhbmUiXV0=/file.jpg?sha=90805fa1ec057a45"
     },
     {
-      "id": "124782-3",
-      "startsAt": "2026-12-27T11:00:00",
-      "endsAt": "2026-12-27T11:00:00",
-      "title": "«Новогодний детектив»",
-      "categoryId": "kids",
-      "venueId": "dramteatr",
-      "price": -1,
-      "priceNote": "Точная цена — на странице продавца билетов",
-      "ageLimit": "6+",
-      "description": "В канун Нового года в сказочном городе происходит настоящее чрезвычайное происшествие — таинственным образом пропадает волшебный мешок с письмами к Деду Морозу! Под угрозой оказываются заветные детские мечты, подарки и сам праздник.\n\nЗа дело берется самый проницательный и харизматичный сыщик — Детектив Слежкин. Вместе со своими верными и отважными помощниками он начинает расследование, полное тайн, неожиданных улик и сказочных превращений. Героям предстоит столкнуться с коварными ловушками, оказаться в темном подземелье и проявить настоящую смекалку, чтобы спасти Новый год.\n\nСказка наполнена юмором (понятным как детям, так и их родителям), динамичными погонями и интерактивными элементами, где маленькие зрители могут помочь следствию.\n\nВ сказке вы увидете следующих героев:\n\nДетектив Слежкин — главный сыщик, эксцентричный, умный, но иногда излишне драматичный. …",
-      "highlights": null,
-      "recurring": "4 даты",
-      "source": "Klops.ru — афиша Калининграда",
-      "sourceUrl": "https://klops.ru/afisha/124782-novogodniy-detektiv",
-      "ticketUrl": "https://widget.afisha.yandex.ru/w/events/916738?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=22",
-      "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzExXC8xMVwvM3FhMTYyMndmOF9hNDEzNjM2OF85NTQzXzQ0ZTJfOWRlZV9kZWMwZGE4ODZlYWYuanBlZyJdLFsicCIsInRodW1iIiwiMTAwMHg1NjgjIl0sWyJwIiwiZW5jb2RlIiwianBnIiwiLXF1YWxpdHkgODUgLXN0cmlwIC1pbnRlcmxhY2UgUGxhbmUiXV0=/file.jpg?sha=297068b274df602f"
-    },
-    {
       "id": "124543-1",
       "startsAt": "2026-12-27T11:00:00",
       "endsAt": "2026-12-27T11:00:00",
@@ -1791,6 +1820,24 @@
       "sourceUrl": "https://klops.ru/afisha/124543-pif-i-lira-yolka-na-vode-2",
       "ticketUrl": "https://widget.afisha.yandex.ru/w/events/903880?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=22",
       "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzEwXC8xNlwvMnpndmc0cnRpNl8zMTJfMjQwXzFfLnBuZyJdLFsicCIsInRodW1iIiwiMzEyeDI0MCswKzAiXSxbInAiLCJ0aHVtYiIsIjQxNngzMjAjIl0sWyJwIiwiZW5jb2RlIiwianBnIiwiLXF1YWxpdHkgODUgLXN0cmlwIC1pbnRlcmxhY2UgUGxhbmUiXV0=/file.jpg?sha=7378446e7c22abad"
+    },
+    {
+      "id": "124782-3",
+      "startsAt": "2026-12-27T11:00:00",
+      "endsAt": "2026-12-27T11:00:00",
+      "title": "«Новогодний детектив»",
+      "categoryId": "kids",
+      "venueId": "dramteatr",
+      "price": -1,
+      "priceNote": "Точная цена — на странице продавца билетов",
+      "ageLimit": "6+",
+      "description": "В канун Нового года в сказочном городе происходит настоящее чрезвычайное происшествие — таинственным образом пропадает волшебный мешок с письмами к Деду Морозу! Под угрозой оказываются заветные детские мечты, подарки и сам праздник.\n\nЗа дело берется самый проницательный и харизматичный сыщик — Детектив Слежкин. Вместе со своими верными и отважными помощниками он начинает расследование, полное тайн, неожиданных улик и сказочных превращений. Героям предстоит столкнуться с коварными ловушками, оказаться в темном подземелье и проявить настоящую смекалку, чтобы спасти Новый год.\n\nСказка наполнена юмором (понятным как детям, так и их родителям), динамичными погонями и интерактивными элементами, где маленькие зрители могут помочь следствию.\n\nВ сказке вы увидете следующих героев:\n\nДетектив Слежкин — главный сыщик, эксцентричный, умный, но иногда излишне драматичный. …",
+      "highlights": null,
+      "recurring": "4 даты",
+      "source": "Klops.ru — афиша Калининграда",
+      "sourceUrl": "https://klops.ru/afisha/124782-novogodniy-detektiv",
+      "ticketUrl": "https://widget.afisha.yandex.ru/w/events/916738?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=22",
+      "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzExXC8xMVwvM3FhMTYyMndmOF9hNDEzNjM2OF85NTQzXzQ0ZTJfOWRlZV9kZWMwZGE4ODZlYWYuanBlZyJdLFsicCIsInRodW1iIiwiMTAwMHg1NjgjIl0sWyJwIiwiZW5jb2RlIiwianBnIiwiLXF1YWxpdHkgODUgLXN0cmlwIC1pbnRlcmxhY2UgUGxhbmUiXV0=/file.jpg?sha=297068b274df602f"
     },
     {
       "id": "124875-3",
@@ -3251,6 +3298,24 @@
       "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzEyXC8wOVwvcXFpcWY1dm9jXzZiMTI5YjcwYmI2ZGEyNGM5NTQ5NDNmMC5wbmciXSxbInAiLCJ0aHVtYiIsIjQxNngzMjAjIl0sWyJwIiwiZW5jb2RlIiwianBnIiwiLXF1YWxpdHkgODUgLXN0cmlwIC1pbnRlcmxhY2UgUGxhbmUiXV0=/file.jpg?sha=90805fa1ec057a45"
     },
     {
+      "id": "124611-2",
+      "startsAt": "2027-01-09T18:45:00",
+      "endsAt": "2027-01-09T18:45:00",
+      "title": "Гастрономический арт-вечер «Код единорога»",
+      "categoryId": "festivals",
+      "venueId": "nзамок-тапиау",
+      "price": -1,
+      "priceNote": "Точная цена — на странице продавца билетов",
+      "ageLimit": "18+",
+      "description": "Представьте: высокие своды тронного зала, дрожащий свет сотен свечей и шесть шпалер «Дама с единорогом», которые смотрят на вас сквозь века.\n\nВас ждет погружение в историю через средневековое искусство и еду вместе с Ольгой Тесленко. Мы будем «читать» гобелены через шифр пяти чувств, превращая мильфлёр в осязаемую реальность.\n\nКак пройдет вечер:\n\n18:45 Встреча у ворот. Вас окутает пряный аромат приветственного напитка.\n\n19:00 Вы в тронном зале. На столах накрыты холодные закуски. Начало погружения в историю.\n\n19:05 Арт-лекция от Ольги Тесленко о мистике, символизме и истории шпалер «Дама с единорогом».\n\n19:20 Подача горячего под аккомпанемент живой лютни.\n\n19:40 Интерактив «Эхо замка: правда или миф?».\n\n20:20 Подача десерта — идеальный момент, чтобы загадать желание.\n\n20:40 Фотосессия и время для самых искренних бесед.\n\n21:00 Окончание вечера.\n\n21:15 Отправление трансфера. …",
+      "highlights": null,
+      "recurring": "4 даты",
+      "source": "Klops.ru — афиша Калининграда",
+      "sourceUrl": "https://klops.ru/afisha/124611-gastronomicheskiy-art-vecher-kod-edinoroga",
+      "ticketUrl": "https://widget.afisha.yandex.ru/w/events/907579?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=20136",
+      "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzEwXC8yM1wvMTN6Mm5icHJ3OF9rb2RfZWRpbm9yb2dhX2tsb3BzXzQ3LmpwZyJdLFsicCIsInRodW1iIiwiMTAwMHg1NjgjIl0sWyJwIiwiZW5jb2RlIiwianBnIiwiLXF1YWxpdHkgODUgLXN0cmlwIC1pbnRlcmxhY2UgUGxhbmUiXV0=/file.jpg?sha=e14dff08c66fdae8"
+    },
+    {
       "id": "124802-3",
       "startsAt": "2027-01-09T19:00:00",
       "endsAt": "2027-01-09T19:00:00",
@@ -3467,6 +3532,24 @@
       "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzExXC8yM1wvNG1ycmV2emJxMV84NDBfODQwLmpwZyJdLFsicCIsInRodW1iIiwiNDE2eDMyMCMiXSxbInAiLCJlbmNvZGUiLCJqcGciLCItcXVhbGl0eSA4NSAtc3RyaXAgLWludGVybGFjZSBQbGFuZSJdXQ==/file.jpg?sha=2f4792dc55cd628e"
     },
     {
+      "id": "124611-3",
+      "startsAt": "2027-02-14T18:45:00",
+      "endsAt": "2027-02-14T18:45:00",
+      "title": "Гастрономический арт-вечер «Код единорога»",
+      "categoryId": "festivals",
+      "venueId": "nзамок-тапиау",
+      "price": -1,
+      "priceNote": "Точная цена — на странице продавца билетов",
+      "ageLimit": "18+",
+      "description": "Представьте: высокие своды тронного зала, дрожащий свет сотен свечей и шесть шпалер «Дама с единорогом», которые смотрят на вас сквозь века.\n\nВас ждет погружение в историю через средневековое искусство и еду вместе с Ольгой Тесленко. Мы будем «читать» гобелены через шифр пяти чувств, превращая мильфлёр в осязаемую реальность.\n\nКак пройдет вечер:\n\n18:45 Встреча у ворот. Вас окутает пряный аромат приветственного напитка.\n\n19:00 Вы в тронном зале. На столах накрыты холодные закуски. Начало погружения в историю.\n\n19:05 Арт-лекция от Ольги Тесленко о мистике, символизме и истории шпалер «Дама с единорогом».\n\n19:20 Подача горячего под аккомпанемент живой лютни.\n\n19:40 Интерактив «Эхо замка: правда или миф?».\n\n20:20 Подача десерта — идеальный момент, чтобы загадать желание.\n\n20:40 Фотосессия и время для самых искренних бесед.\n\n21:00 Окончание вечера.\n\n21:15 Отправление трансфера. …",
+      "highlights": null,
+      "recurring": "4 даты",
+      "source": "Klops.ru — афиша Калининграда",
+      "sourceUrl": "https://klops.ru/afisha/124611-gastronomicheskiy-art-vecher-kod-edinoroga",
+      "ticketUrl": "https://widget.afisha.yandex.ru/w/events/907579?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=20136",
+      "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzEwXC8yM1wvMTN6Mm5icHJ3OF9rb2RfZWRpbm9yb2dhX2tsb3BzXzQ3LmpwZyJdLFsicCIsInRodW1iIiwiMTAwMHg1NjgjIl0sWyJwIiwiZW5jb2RlIiwianBnIiwiLXF1YWxpdHkgODUgLXN0cmlwIC1pbnRlcmxhY2UgUGxhbmUiXV0=/file.jpg?sha=e14dff08c66fdae8"
+    },
+    {
       "id": "124677",
       "startsAt": "2027-02-14T20:00:00",
       "endsAt": "2027-02-14T20:00:00",
@@ -3537,6 +3620,24 @@
       "sourceUrl": "https://klops.ru/afisha/124351-alessandro-safina-s-simfonicheskim-orkestrom",
       "ticketUrl": "https://widget.afisha.yandex.ru/w/sessions/ticketsteam-571@64075182?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=10859",
       "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzA5XC8yNFwvOTB6amlpa2FrYV9fMzEyXzI0MC5qcGciXSxbInAiLCJ0aHVtYiIsIjMxMngyNDArMCswIl0sWyJwIiwidGh1bWIiLCI0MTZ4MzIwIyJdLFsicCIsImVuY29kZSIsImpwZyIsIi1xdWFsaXR5IDg1IC1zdHJpcCAtaW50ZXJsYWNlIFBsYW5lIl1d/file.jpg?sha=84e9b7d18ec010dd"
+    },
+    {
+      "id": "124611-4",
+      "startsAt": "2027-03-06T18:45:00",
+      "endsAt": "2027-03-06T18:45:00",
+      "title": "Гастрономический арт-вечер «Код единорога»",
+      "categoryId": "festivals",
+      "venueId": "nзамок-тапиау",
+      "price": -1,
+      "priceNote": "Точная цена — на странице продавца билетов",
+      "ageLimit": "18+",
+      "description": "Представьте: высокие своды тронного зала, дрожащий свет сотен свечей и шесть шпалер «Дама с единорогом», которые смотрят на вас сквозь века.\n\nВас ждет погружение в историю через средневековое искусство и еду вместе с Ольгой Тесленко. Мы будем «читать» гобелены через шифр пяти чувств, превращая мильфлёр в осязаемую реальность.\n\nКак пройдет вечер:\n\n18:45 Встреча у ворот. Вас окутает пряный аромат приветственного напитка.\n\n19:00 Вы в тронном зале. На столах накрыты холодные закуски. Начало погружения в историю.\n\n19:05 Арт-лекция от Ольги Тесленко о мистике, символизме и истории шпалер «Дама с единорогом».\n\n19:20 Подача горячего под аккомпанемент живой лютни.\n\n19:40 Интерактив «Эхо замка: правда или миф?».\n\n20:20 Подача десерта — идеальный момент, чтобы загадать желание.\n\n20:40 Фотосессия и время для самых искренних бесед.\n\n21:00 Окончание вечера.\n\n21:15 Отправление трансфера. …",
+      "highlights": null,
+      "recurring": "4 даты",
+      "source": "Klops.ru — афиша Калининграда",
+      "sourceUrl": "https://klops.ru/afisha/124611-gastronomicheskiy-art-vecher-kod-edinoroga",
+      "ticketUrl": "https://widget.afisha.yandex.ru/w/events/907579?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=20136",
+      "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzEwXC8yM1wvMTN6Mm5icHJ3OF9rb2RfZWRpbm9yb2dhX2tsb3BzXzQ3LmpwZyJdLFsicCIsInRodW1iIiwiMTAwMHg1NjgjIl0sWyJwIiwiZW5jb2RlIiwianBnIiwiLXF1YWxpdHkgODUgLXN0cmlwIC1pbnRlcmxhY2UgUGxhbmUiXV0=/file.jpg?sha=e14dff08c66fdae8"
     },
     {
       "id": "124174",

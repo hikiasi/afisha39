@@ -1,32 +1,10 @@
 {
-  "generatedAt": "2026-12-31T12:36:15.832Z",
+  "generatedAt": "2027-01-01T13:02:02.557Z",
   "generator": "scripts/fetch-events.mjs — краулер реальной афиши klops.ru",
   "source": "https://klops.ru/afisha/",
   "note": "Реальные события Калининграда, собранные автоматическим обходом публичной серверной афиши klops.ru (материалы сайта распространяются по лицензии CC BY-SA 4.0). Даты и площадки — из микроформата schema.org/Event. Цена -1 означает платный вход без публикуемой цены.",
-  "horizonDays": 202,
+  "horizonDays": 201,
   "venues": [
-    {
-      "id": "nдворец-спорта-янтарный-amber-arena-",
-      "name": "Дворец спорта \"Янтарный\" (Amber Arena)",
-      "shortName": "ДС «Янтарный»",
-      "address": "",
-      "district": "",
-      "description": "",
-      "site": null,
-      "lat": 54.749263,
-      "lng": 20.485469
-    },
-    {
-      "id": "nдворец-спорта-юность-",
-      "name": "Дворец спорта \"Юность\"",
-      "shortName": "Дворец спорта \"Юность\"",
-      "address": "",
-      "district": "",
-      "description": "",
-      "site": null,
-      "lat": 54.707421,
-      "lng": 20.504046
-    },
     {
       "id": "yantar-hall",
       "name": "Янтарь-Холл",
@@ -39,37 +17,15 @@
       "lng": 20.159533
     },
     {
-      "id": "philharmonic",
-      "name": "Калининградская областная филармония им. Е. Ф. Светланова",
-      "shortName": "Областная филармония",
-      "address": "пр-т Мира, 279 (кирха памяти королевы Луизы) и новый зал на Московском проспекте",
-      "district": "Центральный район",
-      "description": "Главная концертная организация региона: камерный зал в восстановленной кирхе королевы Луизы 1899 года и новый Большой концертный зал с органом.",
-      "site": "https://kldphil.ru",
-      "lat": 54.697547,
-      "lng": 20.509535
-    },
-    {
-      "id": "nтрц-европа-фуд-холл-лес-",
-      "name": "ТРЦ «Европа». Фуд-холл «ЛЕС»",
-      "shortName": "ТРЦ «Европа». Фуд-холл «ЛЕС»",
+      "id": "nдворец-спорта-янтарный-amber-arena-",
+      "name": "Дворец спорта \"Янтарный\" (Amber Arena)",
+      "shortName": "Дворец спорта \"Янтарный\" (Amber Arena)",
       "address": "",
       "district": "",
       "description": "",
       "site": null,
-      "lat": 54.718057,
-      "lng": 20.500103
-    },
-    {
-      "id": "nзамок-нойхаузен",
-      "name": "Замок Нойхаузен",
-      "shortName": "Замок Нойхаузен",
-      "address": "",
-      "district": "",
-      "description": "",
-      "site": null,
-      "lat": 54.77574,
-      "lng": 20.620225
+      "lat": 54.749263,
+      "lng": 20.485469
     },
     {
       "id": "dramteatr",
@@ -83,6 +39,50 @@
       "lng": 20.492629
     },
     {
+      "id": "nзамок-нойхаузен",
+      "name": "Замок Нойхаузен",
+      "shortName": "Замок Нойхаузен",
+      "address": "",
+      "district": "",
+      "description": "",
+      "site": null,
+      "lat": 54.77574,
+      "lng": 20.620225
+    },
+    {
+      "id": "nтрц-европа-фуд-холл-лес-",
+      "name": "ТРЦ «Европа». Фуд-холл «ЛЕС»",
+      "shortName": "ТРЦ «Европа». Фуд-холл «ЛЕС»",
+      "address": "",
+      "district": "",
+      "description": "",
+      "site": null,
+      "lat": 54.718057,
+      "lng": 20.500103
+    },
+    {
+      "id": "nдворец-спорта-юность-",
+      "name": "Дворец спорта \"Юность\"",
+      "shortName": "Дворец спорта \"Юность\"",
+      "address": "",
+      "district": "",
+      "description": "",
+      "site": null,
+      "lat": 54.707421,
+      "lng": 20.504046
+    },
+    {
+      "id": "philharmonic",
+      "name": "Калининградская областная филармония им. Е. Ф. Светланова",
+      "shortName": "Областная филармония",
+      "address": "пр-т Мира, 279 (кирха памяти королевы Луизы) и новый зал на Московском проспекте",
+      "district": "Центральный район",
+      "description": "Главная концертная организация региона: камерный зал в восстановленной кирхе королевы Луизы 1899 года и новый Большой концертный зал с органом.",
+      "site": "https://kldphil.ru",
+      "lat": 54.697547,
+      "lng": 20.509535
+    },
+    {
       "id": "nкафе-солёная-ворона-",
       "name": "Кафе «Солёная ворона»",
       "shortName": "Кафе «Солёная ворона»",
@@ -92,28 +92,6 @@
       "site": null,
       "lat": 54.958167,
       "lng": 20.471285
-    },
-    {
-      "id": "nuniversal-ночной-клуб",
-      "name": "Universal, ночной клуб",
-      "shortName": "Universal, ночной клуб",
-      "address": "",
-      "district": "",
-      "description": "",
-      "site": null,
-      "lat": 54.7206,
-      "lng": 20.482981
-    },
-    {
-      "id": "cathedral",
-      "name": "Кафедральный собор (Кнайпхоф)",
-      "shortName": "Кафедральный собор",
-      "address": "ул. Канта, 1 (остров Кнайпхоф)",
-      "district": "Центральный район",
-      "description": "Готический собор XIV века на острове Кнайпхоф: руины у стенки И. Канта, органный зал и выставочные пространства.",
-      "site": null,
-      "lat": 54.706438,
-      "lng": 20.511817
     },
     {
       "id": "nпоселение-викингов-кауп",
@@ -171,6 +149,17 @@
       "lng": 20.529972
     },
     {
+      "id": "cathedral",
+      "name": "Кафедральный собор (Кнайпхоф)",
+      "shortName": "Кафедральный собор",
+      "address": "ул. Канта, 1 (остров Кнайпхоф)",
+      "district": "Центральный район",
+      "description": "Готический собор XIV века на острове Кнайпхоф: руины у стенки И. Канта, органный зал и выставочные пространства.",
+      "site": null,
+      "lat": 54.706438,
+      "lng": 20.511817
+    },
+    {
       "id": "nкалининградский-областной-музыкальный-те",
       "name": "Калининградский областной музыкальный театр",
       "shortName": "Музыкальный театр",
@@ -224,6 +213,17 @@
       "site": null,
       "lat": 54.681133,
       "lng": 20.48732
+    },
+    {
+      "id": "nдк-железнодорожников",
+      "name": "ДК железнодорожников",
+      "shortName": "ДК железнодорожников",
+      "address": "",
+      "district": "",
+      "description": "",
+      "site": null,
+      "lat": 54.69277,
+      "lng": 20.506903
     },
     {
       "id": "nул-ялтинская-20",
@@ -305,27 +305,9 @@
   ],
   "events": [
     {
-      "id": "124543-1",
-      "startsAt": "2026-12-31T14:00:00",
-      "endsAt": "2026-12-31T14:00:00",
-      "title": "«Пиф и Лира: Ёлка на воде 2»",
-      "categoryId": "kids",
-      "venueId": "nдворец-спорта-юность-",
-      "price": -1,
-      "priceNote": "Точная цена — на странице продавца билетов",
-      "ageLimit": "0+",
-      "description": "Новое новогоднее водно-акробатическое шоу для всей семьи. Еще больше артистов, волшебства и зрелищных номеров на воде и в воздухе.\n\nЭтой зимой Пиф и Лира снова приглашают зрителей в сказочный мир, где вода становится сценой, акробаты взлетают над бассейном, а до наступления Нового года остаются считанные минуты.\n\nНа этот раз Морские часы неожиданно останавливаются прямо перед полуночью. Чтобы время снова пошло и Новый год наступил, Пифу и Лире предстоит отправиться в большое путешествие и разгадать 5 секретов времени. Каждое из них станет началом новой истории и откроет героям и зрителям отдельный сказочный мир.\n\nВ шоу примут участие 100 артистов и спортсменов: синхронисты, прыгуны в воду, воздушные гимнасты и акробаты, актеры и танцоры. …",
-      "highlights": null,
-      "recurring": "4 даты",
-      "source": "Klops.ru — афиша Калининграда",
-      "sourceUrl": "https://klops.ru/afisha/124543-pif-i-lira-yolka-na-vode-2",
-      "ticketUrl": "https://widget.afisha.yandex.ru/w/events/903880?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=22",
-      "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzEwXC8xNlwvMnpndmc0cnRpNl8zMTJfMjQwXzFfLnBuZyJdLFsicCIsInRodW1iIiwiMzEyeDI0MCswKzAiXSxbInAiLCJ0aHVtYiIsIjQxNngzMjAjIl0sWyJwIiwiZW5jb2RlIiwianBnIiwiLXF1YWxpdHkgODUgLXN0cmlwIC1pbnRlcmxhY2UgUGxhbmUiXV0=/file.jpg?sha=7378446e7c22abad"
-    },
-    {
       "id": "121486",
-      "startsAt": "2026-12-31T14:00:00",
-      "endsAt": "2026-12-31T14:00:00",
+      "startsAt": "2027-01-01T14:00:00",
+      "endsAt": "2027-01-01T14:00:00",
       "title": "Выставка «Потоп»",
       "categoryId": "exhibitions",
       "venueId": "nкультурный-квартал-понарт-",
@@ -339,114 +321,6 @@
       "sourceUrl": "https://klops.ru/afisha/121486-vystavka-potop",
       "ticketUrl": "https://widget.afisha.yandex.ru/w/events/734549?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=22",
       "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjVcLzEwXC8xNVwvNmg4bTd6a2ltdF8yMDI1XzEwXzE1XzE1LjQ0LjM3LmpwZyJdLFsicCIsInRodW1iIiwiMTAyNHg3ODcrMCswIl0sWyJwIiwidGh1bWIiLCI0MTZ4MzIwIyJdLFsicCIsImVuY29kZSIsImpwZyIsIi1xdWFsaXR5IDg1IC1zdHJpcCAtaW50ZXJsYWNlIFBsYW5lIl1d/file.jpg?sha=c30128b1ae5bd840"
-    },
-    {
-      "id": "124851-1",
-      "startsAt": "2026-12-31T18:00:00",
-      "endsAt": "2026-12-31T18:00:00",
-      "title": "Игра света и тени",
-      "categoryId": "concerts",
-      "venueId": "cathedral",
-      "price": -1,
-      "priceNote": "Точная цена — на странице продавца билетов",
-      "ageLimit": "6+",
-      "description": "Как ощущается праздник? Чистым, словно Детский альбом Чайковского, снежным, как свиридовская Метель, хулиганским, как Контрасты Азизы Мустафа Заде. Калейдоскоп состояний дарят Вячеслав Золотовский и Евгений Авраменко (орган). Видимое волшебство обеспечат узоры света на сводах.\n\nВ программе: Г. Свиридов, Ф. Ферран, Г. Уоррен, П. Чайковский, А.М. Заде, С. Своллоу, В. Золотовский, А. Цфасман, А. Вильшер, Дж. Талбен-Болл. Концерт сопровождают видеопроекции",
-      "highlights": null,
-      "recurring": "2 даты",
-      "source": "Klops.ru — афиша Калининграда",
-      "sourceUrl": "https://klops.ru/afisha/124851-igra-sveta-i-teni",
-      "ticketUrl": "https://widget.afisha.yandex.ru/w/events/920281?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=22",
-      "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzExXC8xNlwvMmVoZTNxNDBwcF81LmpwZyJdLFsicCIsInRodW1iIiwiMzEyeDI0MCswKzAiXSxbInAiLCJ0aHVtYiIsIjQxNngzMjAjIl0sWyJwIiwiZW5jb2RlIiwianBnIiwiLXF1YWxpdHkgODUgLXN0cmlwIC1pbnRlcmxhY2UgUGxhbmUiXV0=/file.jpg?sha=d298c34764b3d153"
-    },
-    {
-      "id": "124851-2",
-      "startsAt": "2026-12-31T20:00:00",
-      "endsAt": "2026-12-31T20:00:00",
-      "title": "Игра света и тени",
-      "categoryId": "concerts",
-      "venueId": "cathedral",
-      "price": -1,
-      "priceNote": "Точная цена — на странице продавца билетов",
-      "ageLimit": "6+",
-      "description": "Как ощущается праздник? Чистым, словно Детский альбом Чайковского, снежным, как свиридовская Метель, хулиганским, как Контрасты Азизы Мустафа Заде. Калейдоскоп состояний дарят Вячеслав Золотовский и Евгений Авраменко (орган). Видимое волшебство обеспечат узоры света на сводах.\n\nВ программе: Г. Свиридов, Ф. Ферран, Г. Уоррен, П. Чайковский, А.М. Заде, С. Своллоу, В. Золотовский, А. Цфасман, А. Вильшер, Дж. Талбен-Болл. Концерт сопровождают видеопроекции",
-      "highlights": null,
-      "recurring": "2 даты",
-      "source": "Klops.ru — афиша Калининграда",
-      "sourceUrl": "https://klops.ru/afisha/124851-igra-sveta-i-teni",
-      "ticketUrl": "https://widget.afisha.yandex.ru/w/events/920281?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=22",
-      "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzExXC8xNlwvMmVoZTNxNDBwcF81LmpwZyJdLFsicCIsInRodW1iIiwiMzEyeDI0MCswKzAiXSxbInAiLCJ0aHVtYiIsIjQxNngzMjAjIl0sWyJwIiwiZW5jb2RlIiwianBnIiwiLXF1YWxpdHkgODUgLXN0cmlwIC1pbnRlcmxhY2UgUGxhbmUiXV0=/file.jpg?sha=d298c34764b3d153"
-    },
-    {
-      "id": "124852",
-      "startsAt": "2026-12-31T22:00:00",
-      "endsAt": "2026-12-31T22:00:00",
-      "title": "За два часа до полуночи",
-      "categoryId": "concerts",
-      "venueId": "cathedral",
-      "price": -1,
-      "priceNote": "Точная цена — на странице продавца билетов",
-      "ageLimit": "6+",
-      "description": "Что нужно успеть до полуночи? Слушайте музыку, наслаждайтесь настоящим.\n\nТем более до будущего всего два часа. На сцене — Hoffman trio: Ксения Авраменко (флейта), Андрей Степаненко (бандонеон), Александра Чарномская (виолончель), Евгений Авраменко (орган).\n\nВ программе: И.С. Бах, И. Штраус, П. Чайковский, Ф. Борн - Ж. Бизе, А. Пьяццолла, Э. Григ, К. Сен-Санс, Р. Элленберг, Д. Талбен-Болл, Г. Манчини, М. Таривердиев, А. Хачатурян, А. Степаненко\n\nКонцерт сопровождают видеопроекции.",
-      "highlights": null,
-      "recurring": null,
-      "source": "Klops.ru — афиша Калининграда",
-      "sourceUrl": "https://klops.ru/afisha/124852-za-dva-chasa-do-polunochi",
-      "ticketUrl": "https://widget.afisha.yandex.ru/w/sessions/ticketsteam-571@66490426?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=22",
-      "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzExXC8xNlwvNWFseWp2N2xzb181LmpwZyJdLFsicCIsInRodW1iIiwiMzEyeDI0MCswKzAiXSxbInAiLCJ0aHVtYiIsIjQxNngzMjAjIl0sWyJwIiwiZW5jb2RlIiwianBnIiwiLXF1YWxpdHkgODUgLXN0cmlwIC1pbnRlcmxhY2UgUGxhbmUiXV0=/file.jpg?sha=591dbe004851c797"
-    },
-    {
-      "id": "124948",
-      "startsAt": "2026-12-31T22:00:00",
-      "endsAt": "2026-12-31T22:00:00",
-      "title": "Новогодняя ночь в стендап-клубе «Локация»",
-      "categoryId": "festivals",
-      "venueId": "nстендап-клуб-локация-",
-      "price": -1,
-      "priceNote": "Точная цена — на странице продавца билетов",
-      "ageLimit": "18+",
-      "description": "Как Новый год встретишь, так его и проведёшь. Встретьте его так, чтобы весь 2027-й было что вспомнить.\n\n2026-й вёл себя по-разному. 31 декабря ведущий вечера, стендап-комик Лев Крамер, выскажет ему всё: со сцены, при свидетелях, 15 минут без пощады. Это прожарка Старого года.\n\nДальше ваш выход. Мужчины против женщин: выясним раз и навсегда, кто смешнее. Караоке с ведущим, где уметь петь совсем не обязательно. Танцевальный конкурс «Что было дальше?». А всё, что вы весь вечер пишете в наш Telegram-канал, ведущий разгонит со сцены. Так что пишите осторожно. Или наоборот.\n\nДед Мороз и Снегурочка тоже придут, но не такие, как на утреннике. Такого поздравления вы больше нигде не услышите. А ещё шуточные номинации: одна из них вполне может достаться вам.\n\nМежду всем этим праздничный банкет. В 23:00 поздравление Президента, в 00:00 губернатора. После программы танцы с DJ до 3 утра. …",
-      "highlights": null,
-      "recurring": null,
-      "source": "Klops.ru — афиша Калининграда",
-      "sourceUrl": "https://klops.ru/afisha/124948-novogodnyaya-noch-v-stendap-klube-lokatsiya",
-      "ticketUrl": "https://widget.afisha.yandex.ru/w/sessions/ticketsteam-571@66837211?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=22",
-      "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzExXC8yNVwvNzEwanQwc3JjY19fNjAwXzQwMC5wbmciXSxbInAiLCJ0aHVtYiIsIjUyMHg0MDArNDArMCJdLFsicCIsInRodW1iIiwiNDE2eDMyMCMiXSxbInAiLCJlbmNvZGUiLCJqcGciLCItcXVhbGl0eSA4NSAtc3RyaXAgLWludGVybGFjZSBQbGFuZSJdXQ==/file.jpg?sha=5334cb3323e40a02"
-    },
-    {
-      "id": "124844",
-      "startsAt": "2026-12-31T23:00:00",
-      "endsAt": "2026-12-31T23:00:00",
-      "title": "Новогодний VOSKRESNIK в клубе Universal",
-      "categoryId": "festivals",
-      "venueId": "nuniversal-ночной-клуб",
-      "price": -1,
-      "priceNote": "Точная цена — на странице продавца билетов",
-      "ageLimit": "18+",
-      "description": "Новый год в Калининграде: ночь фанки и хаус музыки.\n\nВстречаете Новый год в Калининграде и ещё не придумали, где? Приходите на «Воскресник»!\n\nЧто это такое?\n\nVOSKRESNIK — это танцевальные вечеринки с позитивной фанки и электронной музыкой, тёплой атмосферой и компанией, где легко чувствовать себя своим, даже если вы пришли впервые. Летом мы собирали гостей по воскресеньям на крышах отелей, в городе и даже на Балтийской косе, а на Новый год делаем особенную зимнюю ночь в ночном клубе в центре города.\n\nЧто вас ждёт:\n\nДиско и хаус до утра: узнаваемая классика и современные треки\n\nБой курантов и встреча 2027 года в праздничной атмосфере\n\nМожно забронировать стол со специальным новогодним меню\n\nГде: проспект Мира, 41-43, клуб «Universal». Как найти: ищите «Universal» на картах, а на месте не удивляйтесь, что с проспекта вход не виден: он со двора. Заходите во двор дома 41-43, и вы на месте. …",
-      "highlights": null,
-      "recurring": null,
-      "source": "Klops.ru — афиша Калининграда",
-      "sourceUrl": "https://klops.ru/afisha/124844-novogodniy-voskresnik-v-klube-universal",
-      "ticketUrl": "https://widget.afisha.yandex.ru/w/sessions/ticketsteam-571@66401092?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=22",
-      "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzExXC8xNlwvNWEwbmh3NGdpN19fLmpwZyJdLFsicCIsInRodW1iIiwiNDE2eDMyMCMiXSxbInAiLCJlbmNvZGUiLCJqcGciLCItcXVhbGl0eSA4NSAtc3RyaXAgLWludGVybGFjZSBQbGFuZSJdXQ==/file.jpg?sha=6412796f7c39eea5"
-    },
-    {
-      "id": "124543-2",
-      "startsAt": "2027-01-01T14:00:00",
-      "endsAt": "2027-01-01T14:00:00",
-      "title": "«Пиф и Лира: Ёлка на воде 2»",
-      "categoryId": "kids",
-      "venueId": "nдворец-спорта-юность-",
-      "price": -1,
-      "priceNote": "Точная цена — на странице продавца билетов",
-      "ageLimit": "0+",
-      "description": "Новое новогоднее водно-акробатическое шоу для всей семьи. Еще больше артистов, волшебства и зрелищных номеров на воде и в воздухе.\n\nЭтой зимой Пиф и Лира снова приглашают зрителей в сказочный мир, где вода становится сценой, акробаты взлетают над бассейном, а до наступления Нового года остаются считанные минуты.\n\nНа этот раз Морские часы неожиданно останавливаются прямо перед полуночью. Чтобы время снова пошло и Новый год наступил, Пифу и Лире предстоит отправиться в большое путешествие и разгадать 5 секретов времени. Каждое из них станет началом новой истории и откроет героям и зрителям отдельный сказочный мир.\n\nВ шоу примут участие 100 артистов и спортсменов: синхронисты, прыгуны в воду, воздушные гимнасты и акробаты, актеры и танцоры. …",
-      "highlights": null,
-      "recurring": "4 даты",
-      "source": "Klops.ru — афиша Калининграда",
-      "sourceUrl": "https://klops.ru/afisha/124543-pif-i-lira-yolka-na-vode-2",
-      "ticketUrl": "https://widget.afisha.yandex.ru/w/events/903880?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=22",
-      "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzEwXC8xNlwvMnpndmc0cnRpNl8zMTJfMjQwXzFfLnBuZyJdLFsicCIsInRodW1iIiwiMzEyeDI0MCswKzAiXSxbInAiLCJ0aHVtYiIsIjQxNngzMjAjIl0sWyJwIiwiZW5jb2RlIiwianBnIiwiLXF1YWxpdHkgODUgLXN0cmlwIC1pbnRlcmxhY2UgUGxhbmUiXV0=/file.jpg?sha=7378446e7c22abad"
     },
     {
       "id": "125115-1",
@@ -467,7 +341,7 @@
       "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzEyXC8xMVwvMnhtZWsyOXN3Ml9kY2M2NTYxMzYyM2ZiMDc1MGI5YzUwMDM1MTdjMTQ5OC53ZWJwIl0sWyJwIiwidGh1bWIiLCI0MTZ4MzIwIyJdLFsicCIsImVuY29kZSIsImpwZyIsIi1xdWFsaXR5IDg1IC1zdHJpcCAtaW50ZXJsYWNlIFBsYW5lIl1d/file.jpg?sha=a13a2afcb7e7da80"
     },
     {
-      "id": "124543-3",
+      "id": "124543-1",
       "startsAt": "2027-01-01T17:00:00",
       "endsAt": "2027-01-01T17:00:00",
       "title": "«Пиф и Лира: Ёлка на воде 2»",
@@ -593,7 +467,7 @@
       "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzA5XC8yNVwvOHVzaThwM2VldV82YTJhYjAyN2Y4MmUxYWM4MWRhZTU3ZjgucG5nIl0sWyJwIiwidGh1bWIiLCI0MTZ4MzIwIyJdLFsicCIsImVuY29kZSIsImpwZyIsIi1xdWFsaXR5IDg1IC1zdHJpcCAtaW50ZXJsYWNlIFBsYW5lIl1d/file.jpg?sha=cb7df45f64aafe19"
     },
     {
-      "id": "124543-4",
+      "id": "124543-2",
       "startsAt": "2027-01-02T11:00:00",
       "endsAt": "2027-01-02T11:00:00",
       "title": "«Пиф и Лира: Ёлка на воде 2»",
@@ -699,6 +573,24 @@
       "sourceUrl": "https://klops.ru/afisha/125230-novogodnyaya-programma-v-zamke-noyhauzen-so-2-po-10-yanvarya",
       "ticketUrl": "https://klops.ru/afisha/places/102074-zamok-noyhauzen",
       "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzEyXC8yOVwvMmtxa2k0Ynp6eV9fX18zMTJfMjQwLmpwZyJdLFsicCIsInRodW1iIiwiMzEyeDI0MCswKzAiXSxbInAiLCJ0aHVtYiIsIjQxNngzMjAjIl0sWyJwIiwiZW5jb2RlIiwianBnIiwiLXF1YWxpdHkgODUgLXN0cmlwIC1pbnRlcmxhY2UgUGxhbmUiXV0=/file.jpg?sha=ff3fee286b2a3478"
+    },
+    {
+      "id": "124543-3",
+      "startsAt": "2027-01-02T14:00:00",
+      "endsAt": "2027-01-02T14:00:00",
+      "title": "«Пиф и Лира: Ёлка на воде 2»",
+      "categoryId": "kids",
+      "venueId": "nдворец-спорта-юность-",
+      "price": -1,
+      "priceNote": "Точная цена — на странице продавца билетов",
+      "ageLimit": "0+",
+      "description": "Новое новогоднее водно-акробатическое шоу для всей семьи. Еще больше артистов, волшебства и зрелищных номеров на воде и в воздухе.\n\nЭтой зимой Пиф и Лира снова приглашают зрителей в сказочный мир, где вода становится сценой, акробаты взлетают над бассейном, а до наступления Нового года остаются считанные минуты.\n\nНа этот раз Морские часы неожиданно останавливаются прямо перед полуночью. Чтобы время снова пошло и Новый год наступил, Пифу и Лире предстоит отправиться в большое путешествие и разгадать 5 секретов времени. Каждое из них станет началом новой истории и откроет героям и зрителям отдельный сказочный мир.\n\nВ шоу примут участие 100 артистов и спортсменов: синхронисты, прыгуны в воду, воздушные гимнасты и акробаты, актеры и танцоры. …",
+      "highlights": null,
+      "recurring": "4 даты",
+      "source": "Klops.ru — афиша Калининграда",
+      "sourceUrl": "https://klops.ru/afisha/124543-pif-i-lira-yolka-na-vode-2",
+      "ticketUrl": "https://widget.afisha.yandex.ru/w/events/903880?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=22",
+      "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzEwXC8xNlwvMnpndmc0cnRpNl8zMTJfMjQwXzFfLnBuZyJdLFsicCIsInRodW1iIiwiMzEyeDI0MCswKzAiXSxbInAiLCJ0aHVtYiIsIjQxNngzMjAjIl0sWyJwIiwiZW5jb2RlIiwianBnIiwiLXF1YWxpdHkgODUgLXN0cmlwIC1pbnRlcmxhY2UgUGxhbmUiXV0=/file.jpg?sha=7378446e7c22abad"
     },
     {
       "id": "124708-1",
@@ -827,6 +719,24 @@
       "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzEyXC8xMFwvMjFoNDEyazZoal82YjE5NWZjMjI1ODNiNTQ5MjlhNjk5YzYucG5nIl0sWyJwIiwidGh1bWIiLCI0MTZ4MzIwIyJdLFsicCIsImVuY29kZSIsImpwZyIsIi1xdWFsaXR5IDg1IC1zdHJpcCAtaW50ZXJsYWNlIFBsYW5lIl1d/file.jpg?sha=013f1b888c7a9b36"
     },
     {
+      "id": "124543-4",
+      "startsAt": "2027-01-02T17:00:00",
+      "endsAt": "2027-01-02T17:00:00",
+      "title": "«Пиф и Лира: Ёлка на воде 2»",
+      "categoryId": "kids",
+      "venueId": "nдворец-спорта-юность-",
+      "price": -1,
+      "priceNote": "Точная цена — на странице продавца билетов",
+      "ageLimit": "0+",
+      "description": "Новое новогоднее водно-акробатическое шоу для всей семьи. Еще больше артистов, волшебства и зрелищных номеров на воде и в воздухе.\n\nЭтой зимой Пиф и Лира снова приглашают зрителей в сказочный мир, где вода становится сценой, акробаты взлетают над бассейном, а до наступления Нового года остаются считанные минуты.\n\nНа этот раз Морские часы неожиданно останавливаются прямо перед полуночью. Чтобы время снова пошло и Новый год наступил, Пифу и Лире предстоит отправиться в большое путешествие и разгадать 5 секретов времени. Каждое из них станет началом новой истории и откроет героям и зрителям отдельный сказочный мир.\n\nВ шоу примут участие 100 артистов и спортсменов: синхронисты, прыгуны в воду, воздушные гимнасты и акробаты, актеры и танцоры. …",
+      "highlights": null,
+      "recurring": "4 даты",
+      "source": "Klops.ru — афиша Калининграда",
+      "sourceUrl": "https://klops.ru/afisha/124543-pif-i-lira-yolka-na-vode-2",
+      "ticketUrl": "https://widget.afisha.yandex.ru/w/events/903880?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=22",
+      "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzEwXC8xNlwvMnpndmc0cnRpNl8zMTJfMjQwXzFfLnBuZyJdLFsicCIsInRodW1iIiwiMzEyeDI0MCswKzAiXSxbInAiLCJ0aHVtYiIsIjQxNngzMjAjIl0sWyJwIiwiZW5jb2RlIiwianBnIiwiLXF1YWxpdHkgODUgLXN0cmlwIC1pbnRlcmxhY2UgUGxhbmUiXV0=/file.jpg?sha=7378446e7c22abad"
+    },
+    {
       "id": "124881-1",
       "startsAt": "2027-01-02T17:00:00",
       "endsAt": "2027-01-02T17:00:00",
@@ -935,6 +845,24 @@
       "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzEyXC8wOFwvZDdsYmllZzg5XzJfLnBuZyJdLFsicCIsInRodW1iIiwiNDE2eDMyMCMiXSxbInAiLCJlbmNvZGUiLCJqcGciLCItcXVhbGl0eSA4NSAtc3RyaXAgLWludGVybGFjZSBQbGFuZSJdXQ==/file.jpg?sha=4382d42ec7f68338"
     },
     {
+      "id": "125057",
+      "startsAt": "2027-01-02T18:00:00",
+      "endsAt": "2027-01-02T18:00:00",
+      "title": "Дуэт «Fire»",
+      "categoryId": "concerts",
+      "venueId": "yantar-hall",
+      "price": -1,
+      "priceNote": "Точная цена — на странице продавца билетов",
+      "ageLimit": "6+",
+      "description": "Дуэт «Fire» приглашает вас на яркий концерт «Праздник продолжается!» Вас ждет захватывающий музыкально-танцевальный вечер, наполненный энергией и праздничным духом.\n\nКалининградский дуэт «Fire» — это гармония стильного саксофона и соблазнительного вокала. Гости услышат исполнение музыкальных композиций в разных музыкальных направлениях: Jazz, Funk & Soul, Lounge, Bossa- nova, Blues, Light Pop music, Pop House, Eurodance.\n\nВ это вечер вы попадете в эмоциональный шторм, от романтической грусти до желания пуститься в пляс. В репертуаре дуэта композиции от классического джаза до современных хитов и новинок радио.\n\nЯркая программа подарит атмосферу праздничного настроения всем зрителям этого вечера на весь год!",
+      "highlights": null,
+      "recurring": null,
+      "source": "Klops.ru — афиша Калининграда",
+      "sourceUrl": "https://klops.ru/afisha/125057-duet-fire",
+      "ticketUrl": "https://widget.afisha.yandex.ru/w/sessions/ticketsteam-571@67441733?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=10859",
+      "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzEyXC8wOVwvbXNqd2ZnaWFnX0ZpcmVfMTgwMHg5MDAuanBnIl0sWyJwIiwidGh1bWIiLCI0MTZ4MzIwIyJdLFsicCIsImVuY29kZSIsImpwZyIsIi1xdWFsaXR5IDg1IC1zdHJpcCAtaW50ZXJsYWNlIFBsYW5lIl1d/file.jpg?sha=66f73f89e35e80dc"
+    },
+    {
       "id": "124800-2",
       "startsAt": "2027-01-02T19:00:00",
       "endsAt": "2027-01-02T19:00:00",
@@ -951,6 +879,24 @@
       "sourceUrl": "https://klops.ru/afisha/124800-proverka-opytnyh-komikov",
       "ticketUrl": "https://widget.afisha.yandex.ru/w/events/714451?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=22",
       "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzExXC8xM1wvM3VkdHlmN2c5cF82YTUwZDRkY2MxOTEzODAzNjY2YzAxOGMucG5nIl0sWyJwIiwidGh1bWIiLCI0MTZ4MzIwIyJdLFsicCIsImVuY29kZSIsImpwZyIsIi1xdWFsaXR5IDg1IC1zdHJpcCAtaW50ZXJsYWNlIFBsYW5lIl1d/file.jpg?sha=b2e36ab6deb51126"
+    },
+    {
+      "id": "124510",
+      "startsAt": "2027-01-02T19:00:00",
+      "endsAt": "2027-01-02T19:00:00",
+      "title": "Ефим Шифрин",
+      "categoryId": "concerts",
+      "venueId": "nдк-железнодорожников",
+      "price": -1,
+      "priceNote": "Точная цена — на странице продавца билетов",
+      "ageLimit": "12+",
+      "description": "Ефим Шифрин — один из тех юмористов, одно присутствие которого на сцене уже настраивает на оптимистичный лад. Его жизнелюбие, любовь к зрителю и непревзойдённое мастерство покорили миллионы людей во многих странах мира. Его рассказы и монологи о начальниках и подчинённых, семейных отношениях — разговор обо всех в весёлой, умной интонации и в невероятной причудливой форме, очень точно отражают нашу реальность сегодня.\n\nОн — доктор, излечивающий грусть, тоску и одиночество. Он — непревзойдённый мастер юмора, который так необходим сегодня! Человек незаурядной энергии, он успевает всё: играть в театре, сниматься в телесериалах и полнометражном кино, давать сольные концерты, писать книги, заниматься бодибилдингом, вести блог и живой журнал. Ефим Шифрин получил премию международной сети клубов World Class и стал «Мистер фитнес». …",
+      "highlights": null,
+      "recurring": null,
+      "source": "Klops.ru — афиша Калининграда",
+      "sourceUrl": "https://klops.ru/afisha/124510-efim-shifrin",
+      "ticketUrl": "https://widget.kassir.ru/?type=E&key=ae85de6e-3307-c55d-9e9e-63d6bd140d32&domain=kgd.kassir.ru&id=6088962",
+      "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzEwXC8xM1wvMTd0bThmcThlNl8wMGFjMTIxYTY4ZmUxNTJlZmFlNjViNDAzY2Q4NDJiYy5qcGciXSxbInAiLCJ0aHVtYiIsIjQxNngzMjAjIl0sWyJwIiwiZW5jb2RlIiwianBnIiwiLXF1YWxpdHkgODUgLXN0cmlwIC1pbnRlcmxhY2UgUGxhbmUiXV0=/file.jpg?sha=3dc39c2c2a9a12be"
     },
     {
       "id": "124781-2",
@@ -1025,24 +971,6 @@
       "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzA5XC8yNVwvOWZucmk1Y2h6Ml82YTllYmM5Y2U5ZjJiOTU1ZDBhZWQ1NWQucG5nIl0sWyJwIiwidGh1bWIiLCI0MTZ4MzIwIyJdLFsicCIsImVuY29kZSIsImpwZyIsIi1xdWFsaXR5IDg1IC1zdHJpcCAtaW50ZXJsYWNlIFBsYW5lIl1d/file.jpg?sha=f3ef820d8ba7b489"
     },
     {
-      "id": "124879-2",
-      "startsAt": "2027-01-03T11:00:00",
-      "endsAt": "2027-01-03T11:00:00",
-      "title": "«Пароль — по щучьему велению»",
-      "categoryId": "kids",
-      "venueId": "philharmonic",
-      "price": -1,
-      "priceNote": "Точная цена — на странице продавца билетов",
-      "ageLimit": "0+",
-      "description": "Семейное новогоднее представление с участием Деда Мороза и Снегурочки по мотивам русских сказок.\n\nФилармония приглашает на сказочное новогоднее представление для детей с участием Деда Мороза и Снегурочки. В основе музыкального спектакля – народная сказка о ленивом Емеле и волшебной щуке, которая исполняла все его желания. Однако современность диктует новые условия игры. Игры в прямом смысле, потому и на сцене артисты будут играть в компьютерную игру под кодовым названием «Емеля», а пароль к ней уже известен из названия спектакля. Современная музыка, веселые квесты и оригинальные персонажи – все это музыкальный спектакль для детей и их родителей в концертном зале филармонии. …",
-      "highlights": null,
-      "recurring": "3 даты",
-      "source": "Klops.ru — афиша Калининграда",
-      "sourceUrl": "https://klops.ru/afisha/124879-parol-po-schuchiemu-veleniyu",
-      "ticketUrl": "https://widget.afisha.yandex.ru/w/events/338734?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=22",
-      "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzExXC8xN1wvMnN3Y2w1aDljbl8yOS4xMl8uanBnIl0sWyJwIiwidGh1bWIiLCI0MTZ4MzIwIyJdLFsicCIsImVuY29kZSIsImpwZyIsIi1xdWFsaXR5IDg1IC1zdHJpcCAtaW50ZXJsYWNlIFBsYW5lIl1d/file.jpg?sha=0af08df5d0c7ae53"
-    },
-    {
       "id": "124782-1",
       "startsAt": "2027-01-03T11:00:00",
       "endsAt": "2027-01-03T11:00:00",
@@ -1059,6 +987,24 @@
       "sourceUrl": "https://klops.ru/afisha/124782-novogodniy-detektiv",
       "ticketUrl": "https://widget.afisha.yandex.ru/w/events/916738?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=22",
       "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzExXC8xMVwvM3FhMTYyMndmOF9hNDEzNjM2OF85NTQzXzQ0ZTJfOWRlZV9kZWMwZGE4ODZlYWYuanBlZyJdLFsicCIsInRodW1iIiwiMTAwMHg1NjgjIl0sWyJwIiwiZW5jb2RlIiwianBnIiwiLXF1YWxpdHkgODUgLXN0cmlwIC1pbnRlcmxhY2UgUGxhbmUiXV0=/file.jpg?sha=297068b274df602f"
+    },
+    {
+      "id": "124879-2",
+      "startsAt": "2027-01-03T11:00:00",
+      "endsAt": "2027-01-03T11:00:00",
+      "title": "«Пароль — по щучьему велению»",
+      "categoryId": "kids",
+      "venueId": "philharmonic",
+      "price": -1,
+      "priceNote": "Точная цена — на странице продавца билетов",
+      "ageLimit": "0+",
+      "description": "Семейное новогоднее представление с участием Деда Мороза и Снегурочки по мотивам русских сказок.\n\nФилармония приглашает на сказочное новогоднее представление для детей с участием Деда Мороза и Снегурочки. В основе музыкального спектакля – народная сказка о ленивом Емеле и волшебной щуке, которая исполняла все его желания. Однако современность диктует новые условия игры. Игры в прямом смысле, потому и на сцене артисты будут играть в компьютерную игру под кодовым названием «Емеля», а пароль к ней уже известен из названия спектакля. Современная музыка, веселые квесты и оригинальные персонажи – все это музыкальный спектакль для детей и их родителей в концертном зале филармонии. …",
+      "highlights": null,
+      "recurring": "3 даты",
+      "source": "Klops.ru — афиша Калининграда",
+      "sourceUrl": "https://klops.ru/afisha/124879-parol-po-schuchiemu-veleniyu",
+      "ticketUrl": "https://widget.afisha.yandex.ru/w/events/338734?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=22",
+      "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzExXC8xN1wvMnN3Y2w1aDljbl8yOS4xMl8uanBnIl0sWyJwIiwidGh1bWIiLCI0MTZ4MzIwIyJdLFsicCIsImVuY29kZSIsImpwZyIsIi1xdWFsaXR5IDg1IC1zdHJpcCAtaW50ZXJsYWNlIFBsYW5lIl1d/file.jpg?sha=0af08df5d0c7ae53"
     },
     {
       "id": "124899-1",
@@ -1421,24 +1367,6 @@
       "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzEyXC8zMFwvNG5kdmthaXR3N18zMTJ4MjQwXzNfLmpwZyJdLFsicCIsInRodW1iIiwiNjI0eDQ4MCswKzAiXSxbInAiLCJ0aHVtYiIsIjQxNngzMjAjIl0sWyJwIiwiZW5jb2RlIiwianBnIiwiLXF1YWxpdHkgODUgLXN0cmlwIC1pbnRlcmxhY2UgUGxhbmUiXV0=/file.jpg?sha=27ab54fb59196a8b"
     },
     {
-      "id": "124879-3",
-      "startsAt": "2027-01-04T11:00:00",
-      "endsAt": "2027-01-04T11:00:00",
-      "title": "«Пароль — по щучьему велению»",
-      "categoryId": "kids",
-      "venueId": "philharmonic",
-      "price": -1,
-      "priceNote": "Точная цена — на странице продавца билетов",
-      "ageLimit": "0+",
-      "description": "Семейное новогоднее представление с участием Деда Мороза и Снегурочки по мотивам русских сказок.\n\nФилармония приглашает на сказочное новогоднее представление для детей с участием Деда Мороза и Снегурочки. В основе музыкального спектакля – народная сказка о ленивом Емеле и волшебной щуке, которая исполняла все его желания. Однако современность диктует новые условия игры. Игры в прямом смысле, потому и на сцене артисты будут играть в компьютерную игру под кодовым названием «Емеля», а пароль к ней уже известен из названия спектакля. Современная музыка, веселые квесты и оригинальные персонажи – все это музыкальный спектакль для детей и их родителей в концертном зале филармонии. …",
-      "highlights": null,
-      "recurring": "3 даты",
-      "source": "Klops.ru — афиша Калининграда",
-      "sourceUrl": "https://klops.ru/afisha/124879-parol-po-schuchiemu-veleniyu",
-      "ticketUrl": "https://widget.afisha.yandex.ru/w/events/338734?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=22",
-      "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzExXC8xN1wvMnN3Y2w1aDljbl8yOS4xMl8uanBnIl0sWyJwIiwidGh1bWIiLCI0MTZ4MzIwIyJdLFsicCIsImVuY29kZSIsImpwZyIsIi1xdWFsaXR5IDg1IC1zdHJpcCAtaW50ZXJsYWNlIFBsYW5lIl1d/file.jpg?sha=0af08df5d0c7ae53"
-    },
-    {
       "id": "124782-2",
       "startsAt": "2027-01-04T11:00:00",
       "endsAt": "2027-01-04T11:00:00",
@@ -1455,6 +1383,24 @@
       "sourceUrl": "https://klops.ru/afisha/124782-novogodniy-detektiv",
       "ticketUrl": "https://widget.afisha.yandex.ru/w/events/916738?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=22",
       "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzExXC8xMVwvM3FhMTYyMndmOF9hNDEzNjM2OF85NTQzXzQ0ZTJfOWRlZV9kZWMwZGE4ODZlYWYuanBlZyJdLFsicCIsInRodW1iIiwiMTAwMHg1NjgjIl0sWyJwIiwiZW5jb2RlIiwianBnIiwiLXF1YWxpdHkgODUgLXN0cmlwIC1pbnRlcmxhY2UgUGxhbmUiXV0=/file.jpg?sha=297068b274df602f"
+    },
+    {
+      "id": "124879-3",
+      "startsAt": "2027-01-04T11:00:00",
+      "endsAt": "2027-01-04T11:00:00",
+      "title": "«Пароль — по щучьему велению»",
+      "categoryId": "kids",
+      "venueId": "philharmonic",
+      "price": -1,
+      "priceNote": "Точная цена — на странице продавца билетов",
+      "ageLimit": "0+",
+      "description": "Семейное новогоднее представление с участием Деда Мороза и Снегурочки по мотивам русских сказок.\n\nФилармония приглашает на сказочное новогоднее представление для детей с участием Деда Мороза и Снегурочки. В основе музыкального спектакля – народная сказка о ленивом Емеле и волшебной щуке, которая исполняла все его желания. Однако современность диктует новые условия игры. Игры в прямом смысле, потому и на сцене артисты будут играть в компьютерную игру под кодовым названием «Емеля», а пароль к ней уже известен из названия спектакля. Современная музыка, веселые квесты и оригинальные персонажи – все это музыкальный спектакль для детей и их родителей в концертном зале филармонии. …",
+      "highlights": null,
+      "recurring": "3 даты",
+      "source": "Klops.ru — афиша Калининграда",
+      "sourceUrl": "https://klops.ru/afisha/124879-parol-po-schuchiemu-veleniyu",
+      "ticketUrl": "https://widget.afisha.yandex.ru/w/events/338734?clientKey=168b630a-3a81-42f9-9fe5-a61ea53ac70f&regionId=22",
+      "imageUrl": "https://assets1.klops.ru/affiche_media/W1siZiIsIjIwMjZcLzExXC8xN1wvMnN3Y2w1aDljbl8yOS4xMl8uanBnIl0sWyJwIiwidGh1bWIiLCI0MTZ4MzIwIyJdLFsicCIsImVuY29kZSIsImpwZyIsIi1xdWFsaXR5IDg1IC1zdHJpcCAtaW50ZXJsYWNlIFBsYW5lIl1d/file.jpg?sha=0af08df5d0c7ae53"
     },
     {
       "id": "124729-1",
